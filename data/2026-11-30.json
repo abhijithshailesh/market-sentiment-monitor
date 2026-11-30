@@ -1,0 +1,363 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T12:08:36.276442Z",
+  "overall_sentiment": "bullish",
+  "summary": "Indian stock markets are experiencing a strong bullish wave, driven by robust domestic indices like the Sensex surging past 26,150, supported by falling oil prices and a strengthening rupee. Positive global cues, active trade pact negotiations with the US and Canada, and easing compliance via automated GST reforms are further boosting investor confidence. While minor headwinds exist from potential global rate hikes and tech stock volatility, strong domestic momentum and corporate bonus announcements continue to keep the overall market mood firmly positive.",
+  "bullish_count": 21,
+  "bearish_count": 7,
+  "neutral_count": 11,
+  "headline_count": 39,
+  "headlines": [
+    {
+      "title": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T10:37:37+00:00",
+      "summary": "In November, the Indian rupee achieved its best monthly performance in eight years due to foreign investments. Over $16 billion entered Indian equities as investors rotated from AI-driven markets amidst declining oil prices. The Reserve Bank of India allowed the rupee to strengthen without purchasin",
+      "sentiment": "bullish",
+      "reason": "Strong currency and foreign inflows boost market confidence."
+    },
+    {
+      "title": "IPO lock-in expiry: 26 companies to see nearly 199 million shares unlock in Dec 2026",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-lock-in-expiry-26-companies-to-see-nearly-199-million-shares-unlock-in-dec-2026/slideshow/136290310.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T09:41:26+00:00",
+      "summary": "Nearly 199 million shares across 26 companies will become eligible for trading in December as pre-listing shareholder lock-in periods expire. Mahanadi Coalfields, NSE, Hero Motors and others feature among the major unlocks.",
+      "sentiment": "bearish",
+      "reason": "Massive share unlocks may trigger heavy selling pressure."
+    },
+    {
+      "title": "Retail traders chase APL Apollo-Tata Steel swings with leverage",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/retail-traders-chase-apl-apollo-tata-steel-swings-with-leverage/articleshow/136288193.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T08:46:04+00:00",
+      "summary": "Retail traders sharply increased leveraged bets on APL Apollo Tubes and Tata Steel amid volatility triggered by a proposed stake sale deal. Margin-trading funding in APL Apollo surged fivefold to Rs 550 crore, while Tata Steel’s rose 55% to Rs 1,160 crore. The episode highlights the growing role of ",
+      "sentiment": "neutral",
+      "reason": "High retail leverage increases volatility without clear direction."
+    },
+    {
+      "title": "Japan's Nikkei closes at 2-week high as AI, domestic-demand plays rally",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-closes-at-2-week-high-as-ai-domestic-demand-plays-rally/articleshow/136288227.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T08:34:50+00:00",
+      "summary": "Japan's Nikkei index achieved a remarkable two-week peak, driven by a surge in AI stocks and heightened investor interest. Wall Street's positive performance further invigorated this upward trend, resulting in notable gains within technology and consumer sectors. However, a downturn in the pharmaceu",
+      "sentiment": "bullish",
+      "reason": "Positive global cues support broader emerging market sentiment."
+    },
+    {
+      "title": "European shares gain on tech boost, Spain election optimism",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-shares-gain-on-tech-boost-spain-election-optimism/articleshow/136288182.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T08:33:59+00:00",
+      "summary": "European shares experienced gains following a significant weekly rise that was last observed in mid-May. The STOXX 600 index increased by 0.6%, boosted by technology and banking stocks. Spain's financial market outperformed others after the centre-right People's Party's election victory. Technology ",
+      "sentiment": "bullish",
+      "reason": "Global risk-on sentiment aids Indian equity inflows."
+    },
+    {
+      "title": "Wall Street moves to 23-hour trading from December 6. All you need to know",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-moves-to-23-hour-trading-from-december-6-all-you-need-to-know/slideshow/136288094.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T08:21:18+00:00",
+      "summary": "US stock exchanges Nasdaq and NYSE Arca are preparing to introduce 23-hour trading, five days a week, from December 6, 2026. The extended hours could allow Indian investors to trade US stocks during daytime hours. Here is how the new schedule will work and what it means for investors.",
+      "sentiment": "neutral",
+      "reason": "Active IPO pipeline draws liquidity away from existing stocks."
+    },
+    {
+      "title": "Encube Ethicals, Swara Baby Products among 7 IPOs to raise Rs 5,122 crore this week. Check details",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T08:08:49+00:00",
+      "summary": "Seven IPOs, including Encube Ethicals, Swara Baby Products and Integris Medtech, will open for subscription this week, seeking to raise a combined Rs 5,122 crore across mainboard and SME segments.",
+      "sentiment": "neutral",
+      "reason": "Busy primary market offers primary investment without macro impact."
+    },
+    {
+      "title": "AI stocks crash: CoreWeave, SoftBank and SK Hynix plunge up to 69% from peaks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-stocks-crash-coreweave-softbank-and-sk-hynix-plunge-up-to-69-from-peaks/slideshow/136284984.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T06:36:10+00:00",
+      "summary": "CoreWeave shares have fallen 69% from their peak. AMD is down 42%, Broadcom 41%, Nvidia 37.6%, while Alphabet has lost nearly 30% of its value.",
+      "sentiment": "bearish",
+      "reason": "Global tech sell-off spills over to domestic IT stocks."
+    },
+    {
+      "title": "India’s richest state said to file $1 billion utility IPO soon",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/indias-richest-state-said-to-file-1-billion-utility-ipo-soon/articleshow/136284565.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T06:25:07+00:00",
+      "summary": "Maharashtra State Electricity Distribution Co. (MSEDCL) is likely to file its draft papers for an IPO as early as this week, which could raise up to $1 billion. The proposed offer is expected to be entirely an offer for sale, with its state-owned parent MSEB Holding likely to offload a 10% stake.",
+      "sentiment": "bullish",
+      "reason": "Large IPO boosts market liquidity and investor confidence."
+    },
+    {
+      "title": "Tech picks: Infosys, 360 One among 5 stocks to buy for up to 35% returns in short term",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-infosys-360-one-among-5-stocks-to-buy-for-up-to-35-returns-in-short-term/slideshow/136284447.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T06:02:25+00:00",
+      "summary": "Markets witnessed consolidation last week and ended marginally lower, taking a breather after four consecutive weeks of gains.",
+      "sentiment": "bullish",
+      "reason": "Brokerage stock recommendations encourage retail buying interest."
+    },
+    {
+      "title": "Smallcap mutual funds score big with old-economy stock bets",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-score-big-with-old-economy-stock-bets/articleshow/136283811.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T06:00:01+00:00",
+      "summary": "Smaller mutual fund houses are outperforming larger peers in India, with stock selection and bets on manufacturing, capital goods, healthcare and other less widely owned companies driving strong returns in 2026.",
+      "sentiment": "bullish",
+      "reason": "Strong performance in smallcap funds drives equity inflows."
+    },
+    {
+      "title": "HDFC Bank Share Price Live Updates: HDFC Bank Bonus Updates",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-stock-price-today-live-30-nov-2026/liveblog/136282014.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T04:36:56+00:00",
+      "summary": "",
+      "sentiment": "bullish",
+      "reason": "Bonus share announcements generally boost investor sentiment positively."
+    },
+    {
+      "title": "Grasim Inds Share Price Live Updates: Grasim Inds. Bonus Updates",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/grasim-inds-stock-price-today-live-30-nov-2026/liveblog/136281997.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T04:36:26+00:00",
+      "summary": "",
+      "sentiment": "bullish",
+      "reason": "Bonus issue announcement creates positive momentum for the stock."
+    },
+    {
+      "title": "State Bank of India Share Price Live Updates: Change In Corporate Office Address Of The Bank'S Registrar And Share Transfer Agent (RTA)",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/sbi-stock-price-today-live-30-nov-2026/liveblog/136281925.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T04:35:18+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Administrative change in registrar address has no market impact."
+    },
+    {
+      "title": "HDFC Life Share Price Live Updates: HDFC Life Bonus Updates",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-life-share-price-today-live-updates-30-nov-2026/liveblog/136281837.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T04:34:18+00:00",
+      "summary": "",
+      "sentiment": "bullish",
+      "reason": "Bonus shares announcement typically increases short-term retail demand."
+    },
+    {
+      "title": "Trident among 7 stocks showing RSI trending up",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/trident-among-7-stocks-showing-rsi-trending-up/slideshow/136281810.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T04:28:03+00:00",
+      "summary": "Seven Nifty500 stocks that gained over 4% on November 30 featured in StockEdge’s RSI Trending Up scan, with their Relative Strength Index (RSI) crossing above 50 from below, indicating strengthening price momentum.",
+      "sentiment": "bullish",
+      "reason": "Positive RSI trend indicates strong short-term price momentum."
+    },
+    {
+      "title": "Gold, silver futures slip on MCX. Check key levels, estimates: Gold Silver Rates Live Updates",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-30th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise-title/liveblog/136281557.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T04:26:54+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Precious metals moving independently of equities."
+    },
+    {
+      "title": "Balrampur Chini Mills among 6 stocks showing White Marubozu pattern",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/balrampur-chini-mills-among-6-stocks-showing-white-marubozu-pattern/slideshow/136281648.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T04:22:32+00:00",
+      "summary": "Six Nifty500 stocks featured in StockEdge’s White Marubozu bullish scanner on November 30, signalling strong buying momentum during the trading session.",
+      "sentiment": "bullish",
+      "reason": "Technical bullish reversal pattern indicates positive momentum."
+    },
+    {
+      "title": "Paytm among 8 stocks that close more than 1.5% below VWAP",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/paytm-among-8-stocks-that-close-more-than-1-5-below-vwap/slideshow/136281643.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T04:21:18+00:00",
+      "summary": "Eight Nifty 500 stocks, including Paytm, Godrej Properties and Oberoi Realty, close more than 1.5% below their respective volume-weighted average prices (VWAPs) on November 27, according to StockEdge data. The technical scan identifies stocks that end the session below their average traded prices, w",
+      "sentiment": "bearish",
+      "reason": "Trading below VWAP signals near-term weakness."
+    },
+    {
+      "title": "FIIs pare stakes in 18 smallcaps for 4 straight quarters, but shares soar up to 98% in 6 months. Here are the chart toppers",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-pare-stakes-in-18-smallcaps-for-4-straight-quarters-but-shares-soar-up-to-98-in-6-months-here-are-the-chart-toppers/slideshow/136280872.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T03:42:58+00:00",
+      "summary": "In the Nifty Smallcap 250 universe, FIIs trimmed their stakes in around 18 companies with market capitalisations above Rs 20,000 crore for four consecutive quarters. Yet, these stocks gained as much as 98% over the past six months.",
+      "sentiment": "bullish",
+      "reason": "Strong returns despite FII selling show domestic resilience."
+    },
+    {
+      "title": "Negative breakout: These 7 stocks close below their 200 DMAs",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-close-below-their-200-dmas/slideshow/136280563.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T03:26:24+00:00",
+      "summary": "Seven Nifty 500 stocks, including Adani Energy Solutions, Infosys and Tata Motors, close below their respective 200-day moving averages on November 27, according to StockEdge data. The technical development signals weakness against their long-term price trends, with these stocks falling below a wide",
+      "sentiment": "bearish",
+      "reason": "Stocks breaking below 200 DMAs signal weakness."
+    },
+    {
+      "title": "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus",
+      "url": "https://economictimes.indiatimes.com/markets/forex/traders-gauge-scope-of-rupee-rally-with-equity-flows-rbi-rate-path-in-focus/articleshow/136280225.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T03:12:38+00:00",
+      "summary": "The Indian rupee is set to start the week with a steady outlook against the dollar, confined to a narrow range. Market players will closely monitor foreign portfolio flows for insights into the currency's trajectory, particularly before the Reserve Bank of India's session. With notable foreign equit",
+      "sentiment": "neutral",
+      "reason": "Macro currency and rate factors remain balanced."
+    },
+    {
+      "title": "South Korean shares rise over 3% as government expands market support fund",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korean-shares-rise-over-3-as-government-expands-market-support-fund/articleshow/136280038.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T03:04:16+00:00",
+      "summary": "In a remarkable turnaround, South Korean shares surged over 3% thanks to critical government measures, particularly the enhancement of the stock market stabilisation fund. The KOSPI index climbed to 5,080.23 as positive investor sentiment surged. Major players like Samsung Electronics and SK Hynix l",
+      "sentiment": "bullish",
+      "reason": "Global market support initiatives boost regional sentiment."
+    },
+    {
+      "title": "Oil heads for first monthly loss in five on Middle East exports",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports/articleshow/136279396.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T02:15:00+00:00",
+      "summary": "On Monday, oil prices took a dip, recording their first monthly downturn in five months as exports persisted. Brent crude futures slid to $94.94 while US West Texas Intermediate dropped to $82.96 per barrel. Rising tensions in the Middle East emerged as Iran targeted vessels and Saudi operations. Ye",
+      "sentiment": "bullish",
+      "reason": "Falling oil prices benefit India's import economy."
+    },
+    {
+      "title": "Gold prices extend recovery as focus shifts to US jobs data",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-prices-extend-recovery-as-focus-shifts-to-us-jobs-data/articleshow/136279291.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T02:11:13+00:00",
+      "summary": "Gold prices experienced a significant uptick on Monday, continuing the positive trend from last week as investor focus shifts towards the impending US employment report. Analysts predict an interest rate boost from the Federal Reserve next week, which could enhance gold's allure. In Asia, particular",
+      "sentiment": "neutral",
+      "reason": "Global commodity trends have mixed impact on Indian equities."
+    },
+    {
+      "title": "Japan's 10-year bond yield jumps as BOJ chief signals December rate hike",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/japans-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/articleshow/136279207.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T02:04:10+00:00",
+      "summary": "Japan's 10-year government bond yield rose by 5 basis points, hitting 2.69% on Monday, spurred by Bank of Japan Governor Kazuo Ueda's comments suggesting a potential interest rate hike next month. Ueda underscored the central bank's dedication to sound policy-making in subsequent meetings. Correspon",
+      "sentiment": "bearish",
+      "reason": "Global bond yield spikes can trigger foreign capital outflows."
+    },
+    {
+      "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets/articleshow/136279218.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T02:02:53+00:00",
+      "summary": "The US dollar index climbed to 104.08, indicating heightened capital inflow thanks to a rally in AI stocks. Both the South Korean KOSPI and Japan's Nikkei experienced notable gains, following the bullish trend set by Wall Street. The yen's value was boosted after comments from Bank of Japan Governor",
+      "sentiment": "bearish",
+      "reason": "Strong dollar and hawkish US Fed pressure emerging markets."
+    },
+    {
+      "title": "Stock Market Highlights: Sensex ends 1,682 pts higher, Nifty surges past 26,150; pharma, IT stocks lead gainers",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-30-november-2026/liveblog/136279200.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T01:59:16+00:00",
+      "summary": "",
+      "sentiment": "bullish",
+      "reason": "Strong domestic market rally led by key sectors."
+    },
+    {
+      "title": "Cement companies expect higher H2 growth on housing, infra push",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/cement-companies-expect-higher-h2-growth-on-housing-infra-push/articleshow/136278802.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T01:27:16+00:00",
+      "summary": "Cement manufacturers expect robust growth and margins in the second half of FY27 due to increased construction activity. Companies like UltraTech Cement and Ambuja Cements reported sales growth in Q2 and forecast demand to rise further. Industry experts predict a demand growth rate of around 7-8 per",
+      "sentiment": "bullish",
+      "reason": "Positive Asian market cues support Indian equity sentiment."
+    },
+    {
+      "title": "Asian market shares extend rally, Nvidia remains a risk",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/asian-market-shares-extend-rally-nvidia-remains-a-risk/articleshow/136278683.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-11-30T01:11:22+00:00",
+      "summary": "Asian share markets are on the mend as investors re-enter the scene after a turbulent month, albeit with ongoing global economic worries. Nvidia is gearing up for a big developer conference, facing governance challenges and public scrutiny. The US jobs report, set for release on Friday, is eagerly a",
+      "sentiment": "bullish",
+      "reason": "Trade pact progress boosts investor confidence in Indian economy."
+    },
+    {
+      "title": "India-Canada trade pact negotiations at advanced stage, says Commerce Secretary",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-negotiations-at-advanced-stage-says-commerce-secretary/articleshow/136292659.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-11-30T10:54:29+00:00",
+      "summary": "Advanced negotiations for a free trade agreement are currently underway between India and Canada, with the goal of greatly increasing bilateral trade. Key topics include trade in goods, services, and encouraging investments. Both nations hope to wrap up these discussions by year-end, highlighting Pr",
+      "sentiment": "neutral",
+      "reason": "Long-term sectoral growth with minimal immediate market impact."
+    },
+    {
+      "title": "Government schemes in fisheries sector playing pivotal role in promoting self-employment",
+      "url": "https://economictimes.indiatimes.com/news/economy/agriculture/government-schemes-in-fisheries-sector-playing-pivotal-role-in-promoting-self-employment/articleshow/136290370.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-11-30T10:00:17+00:00",
+      "summary": "Government schemes in Bilaspur are aiding self-employment and strengthening the rural economy in the fisheries sector. Financial assistance is provided to fish farmers for developing modern infrastructure to enhance production. Imran has successfully constructed a cold storage facility, benefiting f",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "GST registration cancellation to go automatic from Dec 1, refund streamlined",
+      "url": "https://economictimes.indiatimes.com/news/economy/finance/automatic-gst-registration-cancellations-and-streamlined-refunds-to-launch-december-1/articleshow/136290172.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-11-30T09:52:23+00:00",
+      "summary": "From December 1, automatic systems will handle GST registration cancellations for compliant traders. The updated Rule 20 allows online cancellations without tax officer intervention for compliant businesses. Refund procedures will improve with revamped Form RFD-01, requiring specific item codes and ",
+      "sentiment": "bullish",
+      "reason": "Simplifies compliance and improves ease of doing business."
+    },
+    {
+      "title": "US team in India for trade pact talks: Official",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-team-in-india-for-trade-pact-talks-official/articleshow/136287420.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-11-30T08:15:11+00:00",
+      "summary": "India and the US began negotiations on the first phase of their bilateral trade agreement on Monday, with talks expected to continue for two to three days. The discussions come after a US Trade Representative report proposed a 25% tariff on Indian imports, which could be capped at 17% if the two cou",
+      "sentiment": "bullish",
+      "reason": "Positive for bilateral trade and macroeconomic outlook."
+    },
+    {
+      "title": "India-Canada trade pact talks at advanced stage: Commerce Secretary",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-trade-pact-talks-at-advanced-stage-commerce-secretary/articleshow/136286107.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-11-30T07:24:44+00:00",
+      "summary": "India and Canada are in advanced-stage negotiations for a proposed free trade agreement, Commerce Secretary Rajesh Agrawal said on Monday. The two countries concluded the sixth round of talks on November 20, covering goods, services, investment and intellectual property.",
+      "sentiment": "bullish",
+      "reason": "Indicates strengthening economic ties and export growth potential."
+    },
+    {
+      "title": "SC Agrotech's digital wellness platform to go live on Nov 27",
+      "url": "https://economictimes.indiatimes.com/news/economy/agriculture/sc-agrotechs-digital-wellness-platform-to-go-live-on-nov-27/articleshow/136283429.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-11-30T05:46:15+00:00",
+      "summary": "SC Agrotech will unveil its innovative browser-based platform, SC Health Suite, dedicated to promoting wellness. This user-friendly platform features 15 tools for health monitoring, allowing users to assess heart rate, track sleep patterns, and more seamlessly through their smartphones, eliminating ",
+      "sentiment": "neutral",
+      "reason": "Company-specific product launch with limited broader market impact."
+    },
+    {
+      "title": "US team in India for trade pact talks: Official",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/us-team-in-india-for-trade-pact-talks-official/articleshow/136282491.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-11-30T05:04:46+00:00",
+      "summary": "The chief negotiator from the US is currently in India for discussions on a bilateral trade agreement. These negotiations are expected to last for two to three days, and they started this morning. Last week, the Indian Commerce and Industry Minister indicated that the trade deal is nearing completio",
+      "sentiment": "bullish",
+      "reason": "Fostering stronger international trade partnerships boosts investor confidence."
+    },
+    {
+      "title": "RBI Policy Meeting: 50 bps December rate hike could trigger bond volatility, shift foreign flows, SBI Research says",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-policy-meeting-50-bps-december-rate-hike-could-trigger-bond-volatility-shift-foreign-flows-sbi-research-says/articleshow/136280998.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-11-30T04:10:32+00:00",
+      "summary": "The Reserve Bank of India's possible 50 basis points increase in the repo rate is likely to affect bond yields significantly, according to SBI Research. This adjustment may lead foreign investors to pivot from equities to debt instruments due to prevailing market volatility. SBI Research predicts a ",
+      "sentiment": "bearish",
+      "reason": "Rate hikes and bond volatility may trigger foreign capital outflows."
+    },
+    {
+      "title": "Sustained government capex crucial to support domestic demand amid global headwinds: EY Report",
+      "url": "https://economictimes.indiatimes.com/news/economy/finance/government-capital-expenditure-vital-for-economic-growth-amid-global-uncertainties-ey-report/articleshow/136279718.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-11-30T02:56:56+00:00",
+      "summary": "Sustaining government capital expenditure is crucial for maintaining domestic demand while export demand remains strong. Capital expenditure growth has slowed compared to the previous year, prompting the need for continued investment. The report highlights a higher government fiscal deficit during t",
+      "sentiment": "neutral",
+      "reason": "General economic advisory highlighting known policy requirements."
+    }
+  ]
+}
