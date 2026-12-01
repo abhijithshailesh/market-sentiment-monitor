@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-01T19:49:24.219700Z",
+  "overall_sentiment": "bullish",
+  "summary": "Indian markets are experiencing a predominantly positive sentiment today, driven by strong November gains in key Nifty 50 stocks, robust foreign inflows, and surging forex reserves. Positive global cues from Wall Street and favorable domestic developments—such as rising sugar output and long-term foreign investment outlooks—are further boosting investor confidence. While minor headwinds like currency pressures and weather uncertainties exist, the overall mood remains optimistic for retail investors.",
+  "bullish_count": 12,
+  "bearish_count": 3,
+  "neutral_count": 41,
+  "headline_count": 56,
+  "headlines": [
+    {
+      "title": "Market Trading Guide: Castrol India, Signature Global among 4 stocks to buy for Wednesday",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-castrol-india-signature-global-among-4-stocks-to-buy-for-wednesday/slideshow/136339075.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T15:47:02+00:00",
+      "summary": "Indian markets begin December cautiously ahead of the RBI policy decision. Market experts recommend four stocks—Signature Global, Castrol India, GE Shipping and Piramal Pharma—citing improving technical indicators, bullish momentum and potential upside from current levels.",
+      "sentiment": "bullish",
+      "reason": "Stock recommendations encourage buying specific equities."
+    },
+    {
+      "title": "Singapore Airlines to inject up to $936 million into Air India to maintain stake",
+      "url": "https://economictimes.indiatimes.com/markets/companies/singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/articleshow/136337669.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T15:08:51+00:00",
+      "summary": "Singapore Airlines has approved a significant capital injection into Air India to maintain its stake in the airline. This capital infusion aims to support Air India's efforts in raising up to 300 billion rupees in equity. The Indian carrier previously announced a record annual loss, prompting the ne",
+      "sentiment": "bullish",
+      "reason": "Foreign direct investment boosts aviation sector confidence."
+    },
+    {
+      "title": "S&amp;P 500, Nasdaq rise as AI stocks extend rebound, kicking off December higher",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/sp-500-nasdaq-open-higher-as-ai-stocks-continue-to-recover/articleshow/136336814.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T15:07:29+00:00",
+      "summary": "In a surprising turn, US stocks showcased their resilience as AI stocks regained confidence following last month's major selloff. The Dow Jones, S&amp;P 500, and Nasdaq Composite celebrated gains, marking a resurgence in investor enthusiasm. However, challenges including financing and regulatory wor",
+      "sentiment": "bullish",
+      "reason": "Positive global cues from Wall Street overnight."
+    },
+    {
+      "title": "Sebi extends technology governance, cybersecurity framework to MII subsidiaries from April 2027",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T13:54:03+00:00",
+      "summary": "The Securities and Exchange Board of India has introduced new technology governance regulations for subsidiaries of market infrastructure institutions, effective April 1, 2027. This initiative is designed to improve technology risk management within the securities market framework. The established I",
+      "sentiment": "neutral",
+      "reason": "Long-term regulatory compliance has minimal immediate market impact."
+    },
+    {
+      "title": "Nasdaq jumps over 1% as AI stocks help Wall Street recoup more losses: Stock Market Live Updates",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-meta-tesla-nvidia-anthropic-amazon-amd-broadcom-fed-rate-hike-treasury-yield-news-1-december-2026/liveblog/136333379.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T13:21:22+00:00",
+      "summary": "",
+      "sentiment": "bullish",
+      "reason": "Positive global cues from Wall Street rebound."
+    },
+    {
+      "title": "Transparent margin models crucial for market participants to plan liquidity: SEBI Chairman",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/transparent-margin-models-crucial-for-market-participants-to-plan-liquidity-sebi-chairman/articleshow/136333050.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T13:19:12+00:00",
+      "summary": "Greater transparency and predictability of margin models help market participants plan their liquidity requirements better, said Securities and Exchange Board of India (SEBI) Chairman Tuhin Kanta Pandey on Tuesday.",
+      "sentiment": "neutral",
+      "reason": "Regulatory statements do not immediately impact trading."
+    },
+    {
+      "title": "Varun Beverages settles disclosure violation case with Sebi; pays Rs 22 lakh",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/varun-beverages-settles-disclosure-violation-case-with-sebi-pays-rs-22-lakh/articleshow/136332921.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T13:17:06+00:00",
+      "summary": "Varun Beverages Ltd has successfully resolved its case with the Securities and Exchange Board of India regarding disclosure matters. The firm agreed to a settlement of Rs 21.94 lakh in light of allegations concerning delays in providing information about terminated Share Purchase Agreements and regu",
+      "sentiment": "neutral",
+      "reason": "Minor settlement with SEBI is already resolved."
+    },
+    {
+      "title": "Foreign inflows to India stocks should stretch into 2027, BlackRock Investment Institute says",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/foreign-inflows-to-india-stocks-should-stretch-into-2027-blackrock-investment-institute-says/articleshow/136332808.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T13:14:07+00:00",
+      "summary": "BlackRock Investment Institute expects the recent return of foreign investors to Indian equities to continue into 2027, as resilient growth in Asia's third-largest economy provides a diversification opportunity for global funds heavily exposed to the AI theme.",
+      "sentiment": "bullish",
+      "reason": "Long-term foreign inflows boost overall market sentiment."
+    },
+    {
+      "title": "Indian bonds inch up in thin trade ahead of RBI meet",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/indian-bonds-inch-up-in-thin-trade-ahead-of-rbi-meet/articleshow/136331785.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T12:44:19+00:00",
+      "summary": "Indian government bonds saw a modest rise as investors awaited the Reserve Bank of India's upcoming decision. The benchmark 6.94% 2036 bond yield fell slightly, reflecting cautious trading activity. The rupee fluctuated after a strong start, showcasing additional investor hesitance. Economists remai",
+      "sentiment": "neutral",
+      "reason": "Bond yields inching up cautiously ahead of the RBI policy meeting."
+    },
+    {
+      "title": "IIFCL provides initial price guidance for debut dollar debt sale: Report",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/iifcl-provides-initial-price-guidance-for-debut-dollar-debt-sale-report/articleshow/136331654.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T12:42:33+00:00",
+      "summary": "India Infrastructure Finance Company plans to issue its debut US dollar-denominated bonds to raise $300 million. The company has provided price guidance at 165 basis points above US Treasuries for these five-year bonds. This issuance is expected to close soon, ahead of the deadline for RBI's discoun",
+      "sentiment": "neutral",
+      "reason": "Routine debut dollar debt sale by IIFCL with minimal domestic impact."
+    },
+    {
+      "title": "EG among 3 stocks hitting 52-week low; slipped up to 13% in a month",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/eg-among-3-stocks-hitting-52-week-low-slipped-up-to-13-in-a-month/slideshow/136330665.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T12:15:35+00:00",
+      "summary": "Three stocks from the BSE Total Market Index hit fresh 52-week lows as Sensex fell 538 points. HEG, Piccadily Agro Industries and VST Tillers Tractors declined up to 13% in a month.",
+      "sentiment": "bearish",
+      "reason": "Stocks hitting 52-week lows signal prevailing weakness in specific segments."
+    },
+    {
+      "title": "Rupee slips after RBI asks oil firms to partly tap market for dollars",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars/articleshow/136325731.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T10:27:48+00:00",
+      "summary": "The Indian rupee closed at 92.50 per dollar after peaking at 91.56 during trading. This drop came after the Reserve Bank of India advised oil firms to acquire dollars from the open market and state-run banks. In November, the rupee saw its most significant monthly increase in eight years, driven by ",
+      "sentiment": "bearish",
+      "reason": "Rupee depreciation due to oil firms tapping the market for dollars."
+    },
+    {
+      "title": "Top of the money pile! In and out of $1 trillion club, Elon Musk still dwarfs everyone",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-of-the-money-pile-in-and-out-of-1-trillion-club-elon-musk-still-dwarfs-everyone/slideshow/136325131.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T10:07:18+00:00",
+      "summary": "Elon Musk's fortune peaked at $1.3 trillion in 2026 before slipping to $887 billion. Despite the decline, he remains far ahead of other global billionaires, while Gautam Adani leads India's wealth rankings.",
+      "sentiment": "neutral",
+      "reason": "Feature on shareholder perks has no direct near-term market impact."
+    },
+    {
+      "title": "Beyond dividends: 7 stocks that offer shareholders exclusive discounts and other perks",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-dividends-7-stocks-that-offer-shareholders-exclusive-discounts-and-other-perks/slideshow/136321775.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T08:38:24+00:00",
+      "summary": "From hotel stay discounts and jewellery offers to shopping vouchers and free meals, these seven listed companies offer shareholders exclusive perks beyond conventional returns from dividends and capital appreciation.",
+      "sentiment": "bullish",
+      "reason": "Strong rupee appreciation boosts foreign investor confidence and market sentiment."
+    },
+    {
+      "title": "Currency Comeback! Rupee strengthens past 92 against USD after best monthly gain in eight years",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/currency-comeback-rupee-strengthens-past-92-against-usd-after-best-monthly-gain-in-eight-years/slideshow/136320570.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T08:09:22+00:00",
+      "summary": "The rupee has staged a sharp turnaround, building on its nearly 3% jump in November, after having fallen nearly 8% to a record low of 96.9650 in May.",
+      "sentiment": "neutral",
+      "reason": "Global tech merger news has negligible direct impact on Indian equities."
+    },
+    {
+      "title": "​SpaceX and Tesla could merge before the end of 2026. 5 key things to know",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/spacex-and-tesla-could-merge-before-2026-ends-5-things-you-need-to-know/slideshow/136317867.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T07:01:03+00:00",
+      "summary": "​SpaceX, which went public earlier this year, is valued at around $1.8 trillion, while Tesla’s valuation stands at approximately $1.6 trillion.",
+      "sentiment": "neutral",
+      "reason": "Global corporate speculation concerning SpaceX and Tesla lacks domestic relevance."
+    },
+    {
+      "title": "Bitcoin, Ethereum, and altcoins: How did their performance compare in 2026?",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/bitcoin-ethereum-and-altcoins-how-did-their-performance-compare-in-2026/articleshow/136317320.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T06:58:08+00:00",
+      "summary": "Bitcoin, Ethereum and major altcoins faced a turbulent 2026, with losses ranging from 30% to nearly 49%. While Bitcoin showed greater resilience amid institutional buying and ETF adoption, Ether and other tokens struggled with outflows and weaker demand. The divergence highlights changing investor p",
+      "sentiment": "neutral",
+      "reason": "Cryptocurrency performance lacks direct impact on Indian equities."
+    },
+    {
+      "title": "Adani Ent Share Price Live Updates: Adani Ent. Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ent-share-price-today-live-01-dec-2026/liveblog/136317205.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T06:48:11+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Routine historical price tracking without directional market triggers."
+    },
+    {
+      "title": "Eicher Motors Share Price Highlights: Eicher Motors Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/eicher-motors-stock-price-live-updates-01-dec-2026/liveblog/136317171.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T06:47:14+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Historical price updates provide no immediate directional trading cues."
+    },
+    {
+      "title": "NTPC Share Price Highlights: NTPC Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ntpc-share-price-today-live-updates-01-dec-2026/liveblog/136317120.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T06:46:23+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Historical price performance data does not alter stock trajectory."
+    },
+    {
+      "title": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/stronger-rupee-aids-indian-bonds-amid-fears-of-larger-rbi-rate-hike/articleshow/136315690.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T05:58:03+00:00",
+      "summary": "Indian government bonds regained most initial losses due to falling oil prices and a strengthened rupee. The yield on the benchmark bond slightly decreased after rising earlier in the day. The rupee gained against the dollar on heavy foreign investment in Indian equities. Concerns about a central ba",
+      "sentiment": "bullish",
+      "reason": "Stronger currency and bond inflows support broader market sentiment."
+    },
+    {
+      "title": "HDFC Bank to Max Healthcare: 10 Nifty 50 stocks that stole the show with up to 26% gains in November",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hdfc-bank-to-max-healthcare-10-nifty-50-stocks-that-stole-the-show-with-up-to-26-gains-in-november/slideshow/136316135.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T05:54:35+00:00",
+      "summary": "HDFC Bank, Max Healthcare and Mahindra &amp; Mahindra led the Nifty 50 gainers in November, with 10 index constituents delivering returns ranging from 16% to 26%.",
+      "sentiment": "bullish",
+      "reason": "Significant Nifty 50 stock gains signal strong market momentum."
+    },
+    {
+      "title": "M&amp;M Share Price Highlights: M&amp;M Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/mahindra-mahindra-ltd-share-price-live-updates-01-dec-2026/liveblog/136315534.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T05:49:27+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Stock price highlights reflect past performance, not future direction."
+    },
+    {
+      "title": "Bloom Energy shares soar 18% after SpaceX AI data centre deal",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bloom-energy-shares-soar-18-after-spacex-ai-data-centre-deal/slideshow/136315616.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T05:46:52+00:00",
+      "summary": "Bloom Energy shares jumped 18% after reports that SpaceX plans to deploy 4.3 GW of its fuel-cell capacity at a proposed $24 billion AI data centre in Texas.",
+      "sentiment": "neutral",
+      "reason": "Global stock movement has negligible direct impact on Indian indices."
+    },
+    {
+      "title": "ONGC Share Price Highlights: ONGC Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/ongc-stock-price-today-live-01-dec-2026/liveblog/136314010.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:37:10+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Standard historical stock price highlights with no directional trigger."
+    },
+    {
+      "title": "Cipla Share Price Highlights: Cipla Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/cipla-share-price-live-01-dec-2026/liveblog/136314003.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:36:57+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Retrospective price movement overview providing no new catalysts."
+    },
+    {
+      "title": "Hindalco Share Price Highlights: Hindalco Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hindalco-share-price-live-updates-01-dec-2026/liveblog/136313995.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:36:45+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "General historical data review without immediate trading signals."
+    },
+    {
+      "title": "Divis Labs Share Price Highlights: Divis Labs Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/divis-labs-share-price-today-live-updates-01-dec-2026/liveblog/136313994.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:36:44+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Past performance summary lacking actionable market direction."
+    },
+    {
+      "title": "Asian Paints Share Price Highlights: Asian Paints Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/asian-paints-share-price-live-updates-01-dec-2026/liveblog/136313992.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:36:43+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Routine stock history overview offering no fresh sentiment."
+    },
+    {
+      "title": "HCL Tech Share Price Highlights: HCL Tech Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hcl-tech-share-price-live-01-dec-2026/liveblog/136313986.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:36:32+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Historical price tracking without new fundamental updates."
+    },
+    {
+      "title": "Titan Company Share Price Highlights: Titan Company Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/titan-company-stock-price-live-updates-01-dec-2026/liveblog/136313984.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:36:31+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Stock price history recap containing no predictive cues."
+    },
+    {
+      "title": "HUL Share Price Highlights: HUL Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hul-share-price-today-live-updates-01-dec-2026/liveblog/136313983.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:36:30+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Past trading data overview with no immediate impact."
+    },
+    {
+      "title": "Tata Consumer Share Price Highlights: Tata Consumer Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-consumer-stock-price-livestock-price-today-live-updates-01-dec-2026/liveblog/136313978.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:36:19+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Stock price history updates reflect past performance without directional bias."
+    },
+    {
+      "title": "HDFC Bank Share Price Highlights: HDFC Bank Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-live-01-dec-2026/liveblog/136313977.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:36:19+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Historical price tracking provides informational context rather than fresh catalysts."
+    },
+    {
+      "title": "Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/adani-ports-sez-stock-price-livestock-price-today-live-updates-01-dec-2026/liveblog/136313976.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:36:17+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Past trading highlights do not indicate future market direction."
+    },
+    {
+      "title": "Dr Reddys Share Price Highlights: Dr. Reddys Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/dr-reddys-share-price-today-live-01-dec-2026/liveblog/136313969.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:36:07+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Retrospective stock movement summaries lack predictive market sentiment value."
+    },
+    {
+      "title": "Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/maruti-suzuki-stock-price-today-live-01-dec-2026/liveblog/136313968.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:36:07+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Historical price reviews are informative but do not drive sentiment."
+    },
+    {
+      "title": "Infosys Share Price Highlights: Infosys Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/infosys-stock-price-today-live-01-dec-2026/liveblog/136313967.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:36:05+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Past performance metrics offer no direct impetus for near-term trading."
+    },
+    {
+      "title": "Nestle India Share Price Highlights: Nestle India Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/nestle-india-share-price-live-updates-01-dec-2026/liveblog/136313963.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:35:54+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Stock history summaries remain neutral regarding upcoming equity movements."
+    },
+    {
+      "title": "Bajaj Auto Share Price Highlights: Bajaj Auto Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-auto-stock-price-today-live-01-dec-2026/liveblog/136313962.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:35:54+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Historical data reviews do not sway short-term equity market sentiment."
+    },
+    {
+      "title": "Bharti Airtel Share Price Highlights: Bharti Airtel Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bharti-airtel-stock-price-livestock-price-today-live-updates-01-dec-2026/liveblog/136313959.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:35:52+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Stock price history updates provide retrospective data without directional market catalysts."
+    },
+    {
+      "title": "BPCL Share Price Highlights: BPCL Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bpcl-share-price-today-live-updates-01-dec-2026/liveblog/136313955.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:35:46+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Historical price summaries offer no new fundamental cues for short-term trading."
+    },
+    {
+      "title": "Wipro Share Price Highlights: Wipro Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/wipro-stock-price-live-updates-01-dec-2026/liveblog/136313954.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:35:46+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Past performance recaps lack actionable news to sway near-term market sentiment."
+    },
+    {
+      "title": "Grasim Inds Share Price Highlights: Grasim Inds. Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/grasim-inds-share-price-live-01-dec-2026/liveblog/136313952.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:35:41+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Stock history logs are informational and do not indicate immediate price trends."
+    },
+    {
+      "title": "Tech Mahindra Share Price Highlights: Tech Mahindra Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tech-mahindra-share-price-live-updates-01-dec-2026/liveblog/136313951.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:35:41+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Historical price highlights remain neutral regarding upcoming equity market direction."
+    },
+    {
+      "title": "Kotak Bank Share Price Highlights: Kotak Bank Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/kotak-bank-share-price-live-updates-01-dec-2026/liveblog/136313948.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:35:39+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Retrospective price metrics lack the forward-looking catalysts needed to shift sentiment."
+    },
+    {
+      "title": "Bajaj Finserv Share Price Highlights: Bajaj Finserv Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/bajaj-finserv-stock-price-livestock-price-today-live-updates-01-dec-2026/liveblog/136313944.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:35:34+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Past price summaries do not provide fresh momentum for short-term sentiment."
+    },
+    {
+      "title": "Hero MotoCorp Share Price Highlights: Hero MotoCorp Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hero-motocorp-share-price-today-live-updates-01-dec-2026/liveblog/136313943.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:35:34+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Historical stock tracking is descriptive rather than a driver of market sentiment."
+    },
+    {
+      "title": "Axis Bank Share Price Highlights: Axis Bank Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/axis-bank-stock-price-today-live-01-dec-2026/liveblog/136313942.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:35:29+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Standard historical stock price highlights for Axis Bank."
+    },
+    {
+      "title": "Britannia Share Price Highlights: Britannia Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/britannia-stock-price-live-updates-01-dec-2026/liveblog/136313941.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-01T04:35:29+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Standard historical stock price highlights for Britannia."
+    },
+    {
+      "title": "India's foreign exchange reserves increase by $46.7 billion in nominal terms during April-September 2026: RBI",
+      "url": "https://economictimes.indiatimes.com/news/economy/finance/indias-foreign-exchange-reserves-increase-by-46-7-billion-in-nominal-terms-during-april-september-2026-rbi/articleshow/136334128.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-01T13:49:14+00:00",
+      "summary": "\"Foreign exchange reserves in nominal terms (i.e., including valuation effects) increased by USD 46.7 billion during April-September 2026 as compared to an accretion of USD 31.8 billion in April-September 2025,\" the central bank noted.",
+      "sentiment": "bullish",
+      "reason": "Surging forex reserves strengthen macroeconomic stability."
+    },
+    {
+      "title": "Government explores direct soil application of green ammonia to cut urea imports",
+      "url": "https://economictimes.indiatimes.com/news/economy/agriculture/government-explores-direct-soil-application-of-green-ammonia-to-cut-urea-imports/articleshow/136326452.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-01T10:50:48+00:00",
+      "summary": "The New and Renewable Energy Ministry collaborates with the agricultural research department to promote the use of green ammonia. This initiative aims to reduce India's dependence on urea imports, which are significant for agriculture. Experiments on the direct injection of green ammonia into soils ",
+      "sentiment": "bullish",
+      "reason": "Policy initiative reduces import costs for fertilizer sector."
+    },
+    {
+      "title": "EU proactively addressing UK Scotch tariff dispute in its India trade talks",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/eu-proactively-addressing-uk-scotch-tariff-dispute-in-its-india-trade-talks/articleshow/136324120.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-01T09:51:47+00:00",
+      "summary": "The European Union is addressing concerns over India's tariff treatment of bulk Scotch imports in its ongoing trade negotiations with New Delhi, fearing similar disputes could affect Irish whiskey and brandy exports. The issue threatens to complicate the India-EU free trade agreement ahead of its pl",
+      "sentiment": "neutral",
+      "reason": "Trade talks progress does not directly impact immediate equities."
+    },
+    {
+      "title": "India's sugar output rises 41% in first two months of 2026/27 season",
+      "url": "https://economictimes.indiatimes.com/news/economy/agriculture/indias-sugar-output-rises-41-in-first-two-months-of-2026/27-season/articleshow/136322536.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-01T09:11:06+00:00",
+      "summary": "India's sugar production rose about 41% to nearly 6 million metric tons in October and November. Production in Maharashtra more than doubled to 3.44 million tons, leading the rise in output. Karnataka's sugar production saw a 14.6% increase, reaching 940,000 tons during this period. Meanwhile, Uttar",
+      "sentiment": "bullish",
+      "reason": "Higher sugar output benefits domestic agro-processing companies."
+    },
+    {
+      "title": "InvITs, REITs to help channel household savings into infrastructure: DIPAM Secretary",
+      "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/invits-reits-to-help-channel-household-savings-into-infrastructure-dipam-secretary/articleshow/136322484.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-01T09:08:58+00:00",
+      "summary": "The importance of Infrastructure Investment Trusts and Real Estate Investment Trusts as vehicles for channeling household savings into infrastructure projects cannot be overstated. Arunish Chawla underscored their effectiveness in linking savings with economic growth at a recent summit. The governme",
+      "sentiment": "bullish",
+      "reason": "Infrastructure financing reforms boost long-term capital formation."
+    },
+    {
+      "title": "Unfavourable weather sows uncertainty for India's farmers, economic growth",
+      "url": "https://economictimes.indiatimes.com/news/economy/agriculture/unfavourable-weather-sows-uncertainty-for-indias-farmers-economic-growth-el-nino-monsoon-deficit-impact-on-agriculture/articleshow/136319364.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-01T08:02:33+00:00",
+      "summary": "India's weak monsoon and El Nino have hit farm output, disrupted winter sowing and squeezed rural incomes, raising fears of a broader consumption slowdown. Farmers are cutting spending as crop losses, rising food prices and higher input costs deepen distress. Slowing rural wages, falling tractor sal",
+      "sentiment": "bearish",
+      "reason": "Unfavorable weather threatens rural demand and agricultural growth."
+    }
+  ]
+}
