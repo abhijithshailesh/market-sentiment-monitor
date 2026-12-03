@@ -1,0 +1,273 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T00:58:12.098955Z",
+  "overall_sentiment": "mixed",
+  "summary": "Indian market sentiment is currently balanced between strong domestic economic catalysts and global headwinds. On the positive side, robust private capital formation, massive long-term investment projections by Crisil, and surging FDI inflows to over $100 billion provide solid underlying growth confidence. However, dampening this optimism are negative global cues from Wall Street, a weakening rupee hitting a near two-week low due to outflows, and localized weakness in smallcap stocks. Retail investors should remain cautious as the market navigates these opposing domestic growth drivers and external pressures ahead of the RBI rate review.",
+  "bullish_count": 6,
+  "bearish_count": 4,
+  "neutral_count": 19,
+  "headline_count": 29,
+  "headlines": [
+    {
+      "title": "India legacy one visit, the Paytm loss and Ajit Jain",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-legacy-one-visit-the-paytm-loss-and-ajit-jain/articleshow/136395704.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-03T00:29:29+00:00",
+      "summary": "Warren Buffet's relationship with India's economy was largely limited throughout his career to limited investments and one visit. He made a notable $300 million investment in Paytm, which eventually incurred losses for Berkshire Hathaway. Despite few direct engagements, his most significant connecti",
+      "sentiment": "neutral",
+      "reason": "Mixed business news with no clear broader market direction."
+    },
+    {
+      "title": "Vietnam EV maker reports over $1 bn Q3 loss despite rising sales",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/vietnam-ev-maker-reports-over-1-bn-q3-loss-despite-rising-sales/articleshow/136382910.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T16:08:00+00:00",
+      "summary": "Nasdaq-listed Vietnamese electric vehicle maker VinFast lost more than $1 billion in the third quarter despite soaring sales, it said on Wednesday, following a prolonged trend. The figures come after VinFast reported net losses of more than $1 billion for each of the last three quarters.",
+      "sentiment": "neutral",
+      "reason": "Global EV sector updates have negligible direct impact on Indian indices."
+    },
+    {
+      "title": "FIU imposes over Rs 8-crore penalty on US crypto exchange Kraken",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/fiu-imposes-over-rs-8-crore-penalty-on-us-crypto-exchange-kraken/articleshow/136382848.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T16:01:07+00:00",
+      "summary": "In a significant move, the Financial Intelligence Unit has levied a hefty penalty exceeding Rs 8.64 crore on Kraken due to serious breaches of India’s anti-money laundering laws. The company reportedly failed to meet essential reporting requirements while servicing Indian clients. The directive unde",
+      "sentiment": "neutral",
+      "reason": "Regulatory penalty on a foreign crypto exchange is unrelated to domestic equities."
+    },
+    {
+      "title": "Govt clears urban infrastructure projects worth Rs 6,100 crore across six states",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/govt-clears-urban-infrastructure-projects-worth-rs-6100-crore-across-six-states/articleshow/136382715.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T15:58:09+00:00",
+      "summary": "On Wednesday, the government approved urban infrastructure projects exceeding Rs 6,100 crore across six states, including Tamil Nadu and Andhra Pradesh. These projects encompass various urban initiatives, such as redevelopment of economically weaker section settlements and stormwater drainage networ",
+      "sentiment": "bullish",
+      "reason": "Government spending on infrastructure boosts sentiment for construction sectors."
+    },
+    {
+      "title": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-trent-among-3-stocks-to-buy-on-thursday-for-healthy-returns/slideshow/136382493.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T15:42:08+00:00",
+      "summary": "Indian markets declined amid profit booking, rising crude prices, rupee weakness and global uncertainty. Amid volatility, market expert Sachin Gupta recommends three stocks—Ipca Laboratories, Trent and V-Mart—with technical breakouts indicating potential upside.",
+      "sentiment": "bullish",
+      "reason": "Positive for the real estate sector and housing demand."
+    },
+    {
+      "title": "Realty firms must focus on building affordable housing projects: Union Min Tokhan Sahu",
+      "url": "https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/realty-firms-must-focus-on-building-affordable-housing-projects-union-min-tokhan-sahu/articleshow/136377843.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T13:43:49+00:00",
+      "summary": "Union Minister Tokhan Sahu urged real estate firms to prioritize affordable housing and rental initiatives while stressing the need for consumer-driven construction methods. He warned against misallocation of funds. NAREDCO's Parveen Jain called for government reforms to tackle the current housing d",
+      "sentiment": "neutral",
+      "reason": "Regulatory clarifications for mutual funds generally have neutral market impact."
+    },
+    {
+      "title": "SEBI clarifies norms for dual directorships on AMC and sponsor group company boards",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-clarifies-norms-for-dual-directorships-on-amc-and-sponsor-group-company-boards/articleshow/136377744.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T13:41:56+00:00",
+      "summary": "The Securities and Exchange Board of India (SEBI) has clarified that independent directors on the boards of asset management companies (AMCs) can also serve as independent directors on the boards of their mutual fund sponsors' group companies, subject to compliance with existing regulatory provision",
+      "sentiment": "neutral",
+      "reason": "Philosophical commentary with no direct impact on stock trading."
+    },
+    {
+      "title": "Anand Mahindra remembers Warren Buffett as 'Warren the Wise', highlights his message on compounding kindness",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/anand-mahindra-remembers-warren-buffett-as-warren-the-wise-highlights-his-message-on-compounding-kindness/articleshow/136377563.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T13:39:01+00:00",
+      "summary": "Anand Mahindra honored Warren Buffett, emphasizing his wisdom that extended beyond financial markets and investments. He highlighted Buffett's choice to pledge his fortune towards charitable causes, showcasing his philanthropic spirit. Mahindra remarked on the importance of kindness, comparing it to",
+      "sentiment": "bullish",
+      "reason": "Stock recommendations and trading guides encourage retail buying activity."
+    },
+    {
+      "title": "US stocks end lower as AI-linked shares retreat:  Stock Market Highlights",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-stocks-amd-nvidia-anthropic-marvell-micron-warren-buffett-berkshire-hathaway-brent-crude-inflation-fed-rate-hike-treasury-yield-news-2nd-december-2026/liveblog/136377553.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T13:31:48+00:00",
+      "summary": "",
+      "sentiment": "bearish",
+      "reason": "Global negative cues typically pressure Indian indices."
+    },
+    {
+      "title": "These 4 investments became Warren Buffett’s best bets",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/these-4-investments-became-warren-buffetts-best-bets/slideshow/136374707.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T12:16:55+00:00",
+      "summary": "Warren Buffett’s greatest investments included American Express, Coca-Cola, Apple and BYD. His strategic bets across financial services, consumer brands, technology and electric vehicles demonstrate his long-term investment philosophy and remarkable ability to identify businesses with lasting compet",
+      "sentiment": "neutral",
+      "reason": "Educational content with no direct market impact."
+    },
+    {
+      "title": "Warren Buffett's biggest wins, boldest calls and costliest mistakes",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/warren-buffetts-biggest-wins-boldest-calls-and-costliest-mistakes/videoshow/136374205.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T12:10:03+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Historical analysis unrelated to current Indian markets."
+    },
+    {
+      "title": "Warren Buffett’s biggest investing mistakes and a winning contrarian bet",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/warren-buffetts-biggest-investing-mistakes-and-a-winning-contrarian-bet/slideshow/136374243.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T12:07:21+00:00",
+      "summary": "Warren Buffett’s investment journey reveals costly mistakes in IBM, Kraft Heinz and Berkshire Hathaway, alongside a major American Express success. His experiences highlight the risks of misjudging competitive advantages and the rewards of contrarian investing.",
+      "sentiment": "neutral",
+      "reason": "Company-specific weakness without broad market impact."
+    },
+    {
+      "title": "Kaynes Technology among 5 stocks hitting 52-week low; shares slipped up to 16% in a month",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/kaynes-technology-among-5-stocks-hitting-52-week-low-shares-slipped-up-to-16-in-a-month/slideshow/136372587.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T11:35:06+00:00",
+      "summary": "Five BSE 1000 stocks, including Kaynes Technology, KEC International and Navneet Education, hit fresh 52-week lows on Wednesday as the Sensex slumped 852 points amid broad-based market weakness.",
+      "sentiment": "bearish",
+      "reason": "Depreciation of rupee negatively impacts foreign fund inflows."
+    },
+    {
+      "title": "9 stocks that turned legendary investor and ‘Oracle of Omaha’ Warren Buffett into a billionaire",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/9-stocks-that-turned-legendary-investor-and-oracle-of-omaha-warren-buffett-into-a-billionaire/slideshow/136372209.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T11:16:21+00:00",
+      "summary": "Warren Buffett built his billionaire fortune by investing in businesses with strong brands, loyal customers and lasting competitive advantages. Here are nine companies that shaped the Oracle of Omaha's legacy.",
+      "sentiment": "neutral",
+      "reason": "Biographical content carrying no immediate trading signal."
+    },
+    {
+      "title": "Rupee hits near two-week low on index rebalancing outflows, oil firms return",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-hits-near-two-week-low-on-index-rebalancing-outflows-oil-firms-return/articleshow/136370559.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T10:49:35+00:00",
+      "summary": "The Indian rupee experienced a decline against the dollar due to heightened demand for foreign currency. Following a recent directive from the RBI, state-run oil refiners have returned to the FX market. Additionally, the strength of the dollar and increasing US Treasury yields placed further pressur",
+      "sentiment": "neutral",
+      "reason": "General financial wisdom with no directional impact."
+    },
+    {
+      "title": "Warren Buffett’s top 10 quotes about life, investing and everything under the sun",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/warren-buffetts-top-10-quotes-about-life-investing-and-everything-under-the-sun/slideshow/136369335.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T09:45:50+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Inspirational quotes lacking actionable market data."
+    },
+    {
+      "title": "RBI Deputy Governor calls for broader bond market liquidity",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/rbi-deputy-governor-calls-for-broader-bond-market-liquidity/articleshow/136366727.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T08:57:33+00:00",
+      "summary": "India's debt markets require significant upgrades to liquidity and transaction absorption mechanisms for better performance. With approximately 60 percent of trades happening in the seven-to-ten-year segment, diversifying offerings is vital. Strengthening repo and derivatives markets could yield mor",
+      "sentiment": "neutral",
+      "reason": "Broader bond liquidity policy has mixed, indirect market impact."
+    },
+    {
+      "title": "HDFC Bank Share Price Live Updates: HDFC Bank Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/hdfc-bank-share-price-live-updates-02-dec-2026/liveblog/136363142.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T06:49:04+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Standard live stock price updates are directionless."
+    },
+    {
+      "title": "Tata Steel Share Price Live Updates: Tata Steel Stock Price History",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/stock-liveblog/tata-steel-share-price-today-live-02-dec-2026/liveblog/136362994.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T06:47:21+00:00",
+      "summary": "",
+      "sentiment": "neutral",
+      "reason": "Standard live stock price updates are directionless."
+    },
+    {
+      "title": "Wall Street mourns the demise of Warren Buffett: Bill Gates, Tim Cook &amp; others pay tribute",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-street-mourns-the-demise-of-warren-buffett-bill-gates-tim-cook-amp-others-pay-tribute/slideshow/136363211.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T06:36:14+00:00",
+      "summary": "Global business leaders and prominent investors paid tribute to Warren Buffett following his death at 96, remembering his investment acumen, integrity and mentorship. Bill Gates, Tim Cook, Jamie Dimon, Michael Burry and Ray Dalio recalled his influence on their lives and careers.",
+      "sentiment": "neutral",
+      "reason": "Global tribute news lacks direct Indian market impact."
+    },
+    {
+      "title": "Rupee retreats to near 93/USD on outflows, partial return of oil refiners' dollar demand",
+      "url": "https://economictimes.indiatimes.com/markets/forex/rupee-retreats-to-near-93/usd-on-outflows-partial-return-of-oil-refiners-dollar-demand/articleshow/136362277.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T06:32:18+00:00",
+      "summary": "The Indian rupee has dipped near 93 to the dollar due to shifts in portfolio investments by foreign players. With state-run oil refiners back in the market, the demand for dollars surged. After hitting an eight-month peak, the rupee fell nearly 0.5%. Analysts are now anticipating a significant rate ",
+      "sentiment": "bearish",
+      "reason": "Weaker currency and capital outflows weigh on sentiment."
+    },
+    {
+      "title": "Aditya Birla Sun Life AMC and Apollo Tyres among 15 smallcap stocks down over 20% from their 52-week high",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/aditya-birla-sun-life-amc-and-apollo-tyres-among-15-smallcap-stocks-down-over-20-from-their-52-week-high/slideshow/136360937.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T05:35:55+00:00",
+      "summary": "Fifteen Nifty Smallcap 250 companies with market caps above Rs 25,000 crore are trading over 20% below their 52-week highs. Cholamandalam Financial Holdings leads the decline.",
+      "sentiment": "bearish",
+      "reason": "Smallcap correction indicates broader market weakness and caution."
+    },
+    {
+      "title": "Nasdaq Listing: Can Zip unlock value through US business demerger?",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nasdaq-listing-can-zip-unlock-value-through-us-business-demerger/slideshow/136360550.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T05:29:04+00:00",
+      "summary": "Australian BNPL firm Zip plans to separate its US and Australian businesses, with the US unit pursuing a Nasdaq listing. The proposed demerger aims to unlock shareholder value, enable independent growth strategies and attract investors. Zip shares rallied following the announcement as the company re",
+      "sentiment": "neutral",
+      "reason": "Company-specific US demerger has limited domestic impact."
+    },
+    {
+      "title": "Even as trading and markets moved faster, Warren Buffett made patience profitable and cool",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/even-as-trading-and-markets-moved-faster-warren-buffett-made-patience-profitable-and-cool/articleshow/136359698.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-02T05:08:35+00:00",
+      "summary": "Warren Buffett, the chairman and CEO of Berkshire Hathaway, died at the age of 96. His approach to investing emphasized buying good companies at low prices and holding them. Buffett’s annual shareholder meetings drew large crowds who learned from his experiences and insights. He built a reputation f",
+      "sentiment": "neutral",
+      "reason": "General editorial commentary on investing lacks market direction."
+    },
+    {
+      "title": "Private capital formation rising on strong demand: CEA Anantha Nageswaran at ET India Ascends",
+      "url": "https://economictimes.indiatimes.com/news/economy/indicators/private-capital-formation-rising-on-strong-demand-cea-anantha-nageswaran-at-et-india-ascends/articleshow/136389276.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-02T19:17:13+00:00",
+      "summary": "India's economy demonstrates solid growth with rising private investment and improved export competitiveness. Structural reforms initiated in recent years are starting to produce positive outcomes. The chief economic advisor highlighted the importance of reducing business costs, particularly for lan",
+      "sentiment": "bullish",
+      "reason": "Private capex growth signals robust economic expansion and corporate earnings."
+    },
+    {
+      "title": "India's next big growth cycle could bring Rs 155 lakh crore in investments by 2031: Crisil",
+      "url": "https://economictimes.indiatimes.com/news/economy/finance/indias-next-big-growth-cycle-could-bring-rs-155-lakh-crore-in-investments-by-2031-crisil/articleshow/136389202.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-02T19:16:21+00:00",
+      "summary": "India is projected to experience a major investment cycle from 2026 to 2031, with capital expenditure projected to reach Rs 145-155 lakh crore. This growth will be propelled by interconnected sectors including energy, infrastructure, manufacturing, and exports. Despite positive indicators suggesting",
+      "sentiment": "bullish",
+      "reason": "Massive projected investments boost long-term market confidence and economic growth."
+    },
+    {
+      "title": "ET India Ascends Summit: FDI inflows to go past $100 billion this year, says Amardeep Singh Bhatia Secy, DPIIT",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/et-india-ascends-summit-fdi-inflows-to-go-past-100-billion-this-year-says-amardeep-singh-bhatia-secy-dpiit/articleshow/136388536.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-02T18:53:26+00:00",
+      "summary": "Trade pacts enable companies to lower input costs and supply products to destination markets at competitive rates, Amardeep Singh Bhatia Secy, DPIIT, said, adding: \"These FTAs with developed countries provide a clear visibility of demand, demand which will have to be met by supplying quality goods a",
+      "sentiment": "bullish",
+      "reason": "Surging FDI inflows reflect strong global investor confidence in India."
+    },
+    {
+      "title": "India, US wrap up three-day talks on first phase of trade pact",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-wrap-up-three-day-talks-on-first-phase-of-trade-pact/articleshow/136385466.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-02T17:26:17+00:00",
+      "summary": "India and the US recently completed three days of negotiations related to a Bilateral Trade Agreement. These talks were prompted by the new tariffs imposed by the Trump administration last month. The US proposed tariffs of up to 25 percent on imports from India, which India aims to counter.",
+      "sentiment": "neutral",
+      "reason": "Trade talks progress, but concrete economic impact remains uncertain."
+    },
+    {
+      "title": "RBI MPC begins repo rate review as growth, inflation test policy stance",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbi-mpc-begins-repo-rate-review-as-growth-inflation-test-policy-stance/articleshow/136361034.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-02T06:01:46+00:00",
+      "summary": "The Reserve Bank of India's (RBI) Monetary Policy Committee has begun its three day policy review this week, which has economists split over the anticipated repo rate increase, amid strong economic growth and rising inflation. Markets have shown tense anticipation over the committee's policy stateme",
+      "sentiment": "neutral",
+      "reason": "RBI rate review creates cautious market sentiment ahead of decision."
+    }
+  ]
+}
