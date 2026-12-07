@@ -1,219 +1,282 @@
 {
-  "date": "2026-12-04",
-  "generated_at": "2026-12-04T03:30:45.002440Z",
-  "overall_sentiment": "mixed",
-  "summary": "Today's market sentiment is a balanced tug-of-war between strong domestic economic catalysts and external headwinds. On the positive side, ambitious government export targets, upbeat Morgan Stanley upgrades for NSE, and easing SEBI norms are lifting investor confidence. However, persistent global pressures—including a surging dollar causing foreign outflows, rising oil prices, and fears of elevated domestic food inflation—are keeping markets cautious. Overall, domestic growth optimism is helping cushion the impact of negative global cues, leaving the Sensex and Nifty searching for a clear breakout.",
-  "bullish_count": 7,
-  "bearish_count": 5,
-  "neutral_count": 11,
-  "headline_count": 23,
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T11:59:06.369742Z",
+  "overall_sentiment": "neutral",
+  "summary": "AI summary unavailable — see raw headlines below.",
+  "bullish_count": 10,
+  "bearish_count": 2,
+  "neutral_count": 18,
+  "headline_count": 30,
   "headlines": [
     {
-      "title": "KKR-backed InCred Holdings seeks $1 billion valuation in India IPO",
-      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-seeks-1-billion-valuation-in-india-ipo/articleshow/136438222.cms",
+      "title": "Rupee rises 31 paise to 92.72 against US dollar amid stocks rally",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-31-paise-to-92-72-against-us-dollar-amid-stocks-rally/articleshow/136526125.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-04T02:42:52+00:00",
-      "summary": "InCred Holdings has announced a price band for its IPO, seeking a valuation up to $1.02 billion. The IPO subscription will run from December 9 to December 11, with anchor investor bidding on December 8. Additionally, InCred has reduced its fresh issue size and offer for sale volume without providing",
+      "published_at": "2026-12-07T10:55:05+00:00",
+      "summary": "The rupee gained 31 paise, reaching 92.72 against the dollar, driven by substantial foreign portfolio investments in local equities during December. The Sensex surged over 681 points, with NSE Nifty also experiencing significant growth. However, rising crude oil prices and a robust dollar limited fu",
       "sentiment": "bullish",
-      "reason": "Positive startup IPO sentiment boosts market confidence."
+      "reason": "Currency appreciation alongside stock rally boosts investor confidence."
     },
     {
-      "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow/articleshow/136437930.cms",
+      "title": "ONGC, Coal India among top 10 dividend-yield stocks. Do you own any?",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ongc-coal-india-among-top-10-dividend-yield-stocks-do-you-own-any/slideshow/136521276.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-04T02:19:13+00:00",
-      "summary": "The dollar has surged to a 21-month peak, fueled by aggressive tightening expectations from the US and heightened demand for safe-haven assets. Strong performance against the euro and sterling is pushing the yen toward a four-month low. Recent data, including low jobless claims and robust manufactur",
-      "sentiment": "bearish",
-      "reason": "Stronger dollar triggers foreign capital outflows from India."
-    },
-    {
-      "title": "Gold little changed ahead of US payrolls data",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-little-changed-ahead-of-us-payrolls-data/articleshow/136437703.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-04T02:06:28+00:00",
-      "summary": "Gold prices have stabilized following a significant increase, fueled by safe-haven demand amidst a sharp drop in cryptocurrency values. Investors are watchfully anticipating the forthcoming US nonfarm payrolls report, which may provide insights into future monetary policies. The fall in new unemploy",
+      "published_at": "2026-12-07T08:30:26+00:00",
+      "summary": "​ONGC, Coal India and eight other fundamentally strong companies feature among the top dividend-yield stocks, based on prices as of December 4, 2026.",
       "sentiment": "neutral",
-      "reason": "Gold prices stable, minimal direct impact on Indian equities."
+      "reason": "Informational article highlighting high dividend-yielding PSU stocks."
     },
     {
-      "title": "Oil inches up after more than 2% drop, investors eye Middle East disruptions",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions/articleshow/136437692.cms",
+      "title": "India bonds steady as traders await Fed decision",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-as-traders-await-fed-decision/articleshow/136518768.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-04T02:03:02+00:00",
-      "summary": "On Friday, oil prices exhibited minimal shifts as growing US crude and fuel stockpiles helped calm the market. The US Energy Information Administration indicated a rise in crude inventories and refinery output, impacting oil dynamics. Brent crude futures observed a minor uptick, while West Texas Int",
-      "sentiment": "bearish",
-      "reason": "Rising oil prices pressure India's current account and inflation."
+      "published_at": "2026-12-07T07:28:49+00:00",
+      "summary": "Indian government bonds maintained stability as traders anticipated the Federal Reserve's policy decisions. Weaker economic indicators decreased expectations for significant rate shifts, influencing US yields. A substantial bond supply of approximately 320 billion rupees is expected in the domestic ",
+      "sentiment": "neutral",
+      "reason": "Domestic bond markets awaiting US Federal Reserve decisions."
     },
     {
-      "title": "Stock Market Live Updates: GIFT Nifty signals a muted start; Asian shares trade higher",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-tvs-motor-share-price-04-december-2026/liveblog/136437667.cms",
+      "title": "23-hour US stock trading begins: Opportunities and risks for global investors",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/23-hour-us-stock-trading-begins-opportunities-and-risks-for-global-investors/slideshow/136519114.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-04T01:48:23+00:00",
+      "published_at": "2026-12-07T07:03:24+00:00",
+      "summary": "U.S. exchanges have introduced 23-hour weekday stock trading to give global investors greater access, but thinner overnight liquidity could mean wider spreads and more volatility. The shift also comes as markets weigh Nvidia-related concerns and the Fed’s final policy meeting of the year.",
+      "sentiment": "neutral",
+      "reason": "Broad discussion on US trading hours without direct domestic impact."
+    },
+    {
+      "title": "India bonds seen rising as Treasury yields dip on weak US data",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-seen-rising-as-treasury-yields-dip-on-weak-us-data/articleshow/136518040.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T06:59:15+00:00",
+      "summary": "Indian government bonds are anticipated to rise following the decline in US Treasury yields due to weaker economic data. The benchmark 6.94% 2036 India bond yield is expected to range between 7.28% and 7.32% on Monday. The Reserve Bank of India raised the repo rate by 50 basis points to 6% amid risi",
+      "sentiment": "bullish",
+      "reason": "Positive analyst recommendations for short-term stock gains."
+    },
+    {
+      "title": "Tech picks: Tata Motors, Cohance among 5 stocks to buy for up to 20% returns in short term",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tech-picks-tata-motors-cohance-among-5-stocks-to-buy-for-up-to-20-returns-in-short-term/slideshow/136517642.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T06:23:47+00:00",
+      "summary": "Market experts identify five stocks, including Tata Motors CV, Cohance Lifesciences and BDL, with short-term upside potential of up to 20%, based on technical indicators and price patterns.",
+      "sentiment": "neutral",
+      "reason": "Standard weekly watchlist of global market triggers."
+    },
+    {
+      "title": "Global Markets: 5 key triggers investors will track this week",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-5-key-triggers-investors-will-track-this-week/slideshow/136516838.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T05:57:14+00:00",
+      "summary": "Global markets brace for key central bank rate decisions, inflation data and China’s economic indicators, while AI valuation concerns, technology stock volatility and diverging monetary policy outlooks shape investor sentiment heading into 2027.",
+      "sentiment": "bullish",
+      "reason": "Rupee strengthens as fading Fed rate hike bets aid sentiment."
+    },
+    {
+      "title": "Rupee inches higher as Fed rate hike bets cool, traders cite muted flows",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-inches-higher-as-fed-rate-hike-bets-cool-traders-cite-muted-flows/articleshow/136516451.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T05:54:36+00:00",
+      "summary": "The Indian rupee is exhibiting impressive stability following a decrease in anticipated US interest rate increases and adjustments in RBI's monetary policy. Currently trading at 92.82450, up from the previous close of 92.97, the rupee reflects a marginal increase. State-run oil refiners have resumed",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "Ashok Leyland among 3 midcap stocks with a rising dividend payout ratio for 5 consecutive years",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ashok-leyland-among-3-midcap-stocks-with-a-rising-dividend-payout-ratio-for-5-consecutive-years/slideshow/136516883.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T05:50:39+00:00",
+      "summary": "Ashok Leyland, L&amp;T Technology Services and Escorts Kubota have steadily increased the share of profits distributed to shareholders over five consecutive years.",
+      "sentiment": "bullish",
+      "reason": "Consistent dividend growth attracts reliable long-term investors."
+    },
+    {
+      "title": "Tata Motors among 5 stocks showing White Marubozu pattern",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-among-5-stocks-showing-white-marubozu-pattern/slideshow/136514400.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T04:05:16+00:00",
+      "summary": "Five Nifty 500 stocks, including Tata Motors, Bank of India and eClerx Services, featured on StockEdge's White Marubozu bullish scanner on December 7, indicating strong buying momentum during the session.",
+      "sentiment": "bullish",
+      "reason": "White Marubozu pattern indicates strong buying momentum."
+    },
+    {
+      "title": "Ola Electric Mobility among 3 stocks that closed above VWAP",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ola-electric-mobility-among-3-stocks-that-closed-above-vwap/slideshow/136514343.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T03:55:41+00:00",
+      "summary": "When a stock closes above its VWAP, it means its closing price is higher than its volume-weighted average traded price during the day.",
+      "sentiment": "bullish",
+      "reason": "Trading above VWAP signals strong intraday buyer demand."
+    },
+    {
+      "title": "Positive Breakout: These 7 stocks close above their 200 DMA",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-7-stocks-close-above-their-200-dma/slideshow/136514304.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T03:55:19+00:00",
+      "summary": "​Seven Nifty 500 stocks, including Tata Chemicals, Tata Motors and Infosys, closed above their respective 200-day moving averages on December 4, signalling a potential positive shift in their long-term price trends.",
+      "sentiment": "bullish",
+      "reason": "Crossing 200 DMA indicates strong long-term bullish trend."
+    },
+    {
+      "title": "US exchanges expand stock trading to 23 hours a day: US Stock Market Live Updates",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dow-jones-today-live-updates-us-stock-market-nasdaq-sp-500/liveblog/136513746.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T03:16:46+00:00",
       "summary": "",
       "sentiment": "neutral",
-      "reason": "Mixed global cues lead to flat domestic market opening."
+      "reason": "IPO launch is company-specific with mixed issue size impact."
     },
     {
-      "title": "Global Market Today: Asian stocks rise as Korea rallies, Bitcoin sinks",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-to-track-us-chip-rally-bitcoin-sinks/articleshow/136437109.cms",
+      "title": "Indian appliance maker Atomberg to launch IPO on December 11, cuts issue size",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/indian-appliance-maker-atomberg-to-launch-ipo-on-december-11-cuts-issue-size/articleshow/136513124.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-04T01:03:49+00:00",
-      "summary": "MSCI Inc.’s Asia Pacific equity index rose 0.5%, led by gains in tech shares. South Korea’s Kospi Index climbed 2.6%, extending its rebound from a Nov. 25 low to more than 20% and putting the benchmark in a technical bull market. Chip heavyweights SK Hynix Inc. and Samsung Electronics Co. each gaine",
+      "published_at": "2026-12-07T02:54:44+00:00",
+      "summary": "Atomberg Technologies plans to launch its initial public offering on December 11 of this year. The company has reduced the size of its fresh issue to 4.25 billion rupees from 4.5 billion rupees. It will also lower the offer-for-sale component to 71.2 million shares from 76.5 million shares. The fund",
       "sentiment": "neutral",
-      "reason": "Mixed regional trends offer no clear direction for NSE."
+      "reason": "Precious metals rally can divert funds from equities."
     },
     {
-      "title": "Mapping the Market: Goldman shares ready to rebound",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/mapping-the-market-goldman-shares-ready-to-rebound/articleshow/136424728.cms",
+      "title": "Gold Silver Rates Live Updates: Gold rallies Rs 6,000/10 gram in 4 days; silver trades at Rs 1.62 lakh/kg. Key levels to track",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-7th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136513518.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T15:15:07+00:00",
-      "summary": "Shares in Goldman Sachs fell more than 30%, peak to trough, from the all-time high hit in July, but they now appear ripe for a bounce, technical analysis",
-      "sentiment": "neutral",
-      "reason": "US stock movement has negligible impact on Indian markets."
-    },
-    {
-      "title": "American Eagle falls as concerns around women's denim business linger",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/american-eagle-falls-as-concerns-around-womens-denim-business-linger/articleshow/136424640.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T15:12:59+00:00",
-      "summary": "Shares of American Eagle Outfitters plunged 10% in premarket trading on Thursday after the apparel retailer missed quarterly sales expectations, bogged down by weakness in its",
-      "sentiment": "neutral",
-      "reason": "US retail stock drop is irrelevant to Indian equities."
-    },
-    {
-      "title": "IEX incorporates wholly-owned subsidiary for mineral trading",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/iex-incorporates-wholly-owned-subsidiary-for-mineral-trading/articleshow/136421938.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T13:53:20+00:00",
-      "summary": "The incorporated entity belongs to the financial services industry, under the division 'activities auxiliary to financial service activities' and will operate as a mineral exchange, IEX informed the BSE.",
-      "sentiment": "bullish",
-      "reason": "Expansion into mineral trading diversifies revenue and supports growth."
-    },
-    {
-      "title": "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-nse-target-price-by-20-to-rs-2785-raises-fy27-fy29-eps-estimates/articleshow/136421834.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T13:51:42+00:00",
-      "summary": "Morgan Stanley has raised its FY27-FY29 earnings per share (EPS) estimates for the National Stock Exchange (NSE) by 7-10 per cent and increased its price target by 20 per cent to Rs 2,785, citing a faster-than-expected recovery in trading activity following the second-quarter slowdown and an improve",
-      "sentiment": "bullish",
-      "reason": "Target price upgrade by Morgan Stanley boosts investor confidence."
-    },
-    {
-      "title": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits/articleshow/136421771.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T13:49:43+00:00",
-      "summary": "The Securities and Exchange Board of India (SEBI) on Thursday eased the unitholder approval norms for the conversion of privately listed Infrastructure Investment Trusts (InvITs) into public InvITs by making the mandatory 75 per cent approval requirement applicable to the total votes cast rather tha",
-      "sentiment": "bullish",
-      "reason": "Easier conversion norms improve liquidity and fundraising for InvITs."
-    },
-    {
-      "title": "V-Marc India, 10 others pay Rs 7-cr to settle Sebi case over alleged IPO irregularities",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/v-marc-india-10-others-pay-rs-7-cr-to-settle-sebi-case-over-alleged-ipo-irregularities/articleshow/136420691.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T13:48:11+00:00",
-      "summary": "The settlement follows allegations that V-Marc India and its management, in connivance with Prijesh Kurani, devised a scheme to manipulate initial public offering (IPO) subscriptions and the company's share price after listing by routing multiple funds through multiple entities.",
-      "sentiment": "neutral",
-      "reason": "Settlement of historical IPO irregularities removes regulatory overhang."
-    },
-    {
-      "title": "US market ends mixed after senators grill Nvidia CEO: Stock Market Highlights",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-cryptocurrency-bitcoin-price-jensen-huang-fed-rate-hike-meta-tesla-nvidia-salesforce-apple-alphabet-coinbase-strategy-treasury-yield-news-3rd-december-2026/liveblog/136421076.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T13:25:11+00:00",
+      "published_at": "2026-12-07T02:53:45+00:00",
       "summary": "",
       "sentiment": "neutral",
-      "reason": "Mixed US cues leave Indian markets searching for local direction."
+      "reason": "Global market structural shift with indirect local impact."
     },
     {
-      "title": "India bonds end higher as bulls step in before RBI policy decision",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-end-higher-as-bulls-step-in-before-rbi-policy-decision/articleshow/136420113.cms",
+      "title": "US stocks begin 23-hour trading in new era for Wall Street",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/articleshow/136512924.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T13:09:34+00:00",
-      "summary": "Indian government bonds gained on Thursday, with bond bulls stepping up purchases a day ahead of the Reserve Bank of India's",
+      "published_at": "2026-12-07T02:39:31+00:00",
+      "summary": "US stocks initiated 23-hour trading sessions, aiming to help investors react more swiftly to news. Major exchanges like NYSE and Nasdaq expanded their trading hours to accommodate this change. Although initial trading volumes may be thin, analysts expect significant growth in the future. Institution",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "Gold retreats from over two-week high; Fed decision in focus",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-retreats-from-over-two-week-high-fed-decision-in-focus/articleshow/136512629.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T02:21:49+00:00",
+      "summary": "Gold prices dipped by 0.8% to $3,759.57 per ounce after recently reaching a two-week peak, reflecting cautious investor sentiment. With the upcoming US Federal Open Market Committee meeting looming, analysts anticipate a 95% likelihood of a 25-basis-point rate hike, adding to the market's uncertaint",
+      "sentiment": "neutral",
+      "reason": "Gold drop and Fed focus provide mixed global cues."
+    },
+    {
+      "title": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan: Sources",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources/articleshow/136512464.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T02:10:22+00:00",
+      "summary": "WHI Holdings has made the decision to delay its initial public offering pricing announcement following a serious cybersecurity breach. The company disclosed that an attacker unlawfully accessed over 2,000 files containing sensitive personal information. This incident has compelled WHI to focus its e",
+      "sentiment": "neutral",
+      "reason": "Company-specific cyberattack issue has minimal direct impact on Indian indices."
+    },
+    {
+      "title": "Round-the-clock trading looms, bringing headaches and opportunities",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/round-the-clock-trading-looms-bringing-headaches-and-opportunities/articleshow/136512349.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T02:08:32+00:00",
+      "summary": "Round-the-clock trading for stocks will begin soon, enabling quicker investor reactions to news outside market hours. While some exchanges support this shift, many financial institutions remain skeptical about its practicality. Analysts predict various challenges, including decreased liquidity and i",
+      "sentiment": "neutral",
+      "reason": "Structural exchange changes offer long-term operational shifts without immediate direction."
+    },
+    {
+      "title": "Asian equities are priced for disaster: Manishi Raychaudhuri",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/asian-equities-are-priced-for-disaster-manishi-raychaudhuri/articleshow/136512396.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T02:07:59+00:00",
+      "summary": "Amid the backdrop of rising global interest rates and enduring inflation, Asia's equity markets have experienced heavy selloffs. The heavy reliance on AI investments brings scrutiny to technology valuations, while regulatory challenges around chip exports further complicate matters. The slowdown in ",
       "sentiment": "bullish",
-      "reason": "Bond market strength reflects positive sentiment ahead of RBI policy."
+      "reason": "Undervalued Asian equities suggest potential room for upward rebound."
     },
     {
-      "title": "Why is Bitcoin crashing? 5 factors that sent the crypto giant into a tailspin",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/why-is-bitcoin-crashing-5-factors-that-sent-the-crypto-giant-into-a-tailspin/slideshow/136420070.cms",
+      "title": "Dollar stands tall as traders turn to the Fed",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-stands-tall-as-traders-turn-to-the-fed/articleshow/136512361.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T12:57:32+00:00",
-      "summary": "Bitcoin has plunged 32% in a month, with institutional selling, ETF outflows, rising Treasury yields and Fed uncertainty weighing on sentiment. Here are five factors driving the crypto crash.",
-      "sentiment": "neutral",
-      "reason": "Global crypto crash has minimal direct impact on Indian equities."
-    },
-    {
-      "title": "Navneet Education among 7 stocks hitting 52-week low; slipped up to 11% in a month",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/navneet-education-among-7-stocks-hitting-52-week-low-slipped-up-to-11-in-a-month/slideshow/136417741.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T12:02:59+00:00",
-      "summary": "Seven BSE 1000 stocks, including Navneet Education, CreditAccess Grameen and KEC International, hit fresh 52-week lows on Thursday, with shares declining up to 11% over the past month.",
+      "published_at": "2026-12-07T02:03:40+00:00",
+      "summary": "The dollar continues to exhibit robust strength, fueled by rising expectations surrounding upcoming Federal Reserve interest rate hikes. Simultaneously, central banks globally are gearing up for critical meetings this week, potentially influencing their own rate policies. In the realm of cryptocurre",
       "sentiment": "bearish",
-      "reason": "Stocks hitting 52-week lows indicate persistent weakness in specific segments."
+      "reason": "A strong US dollar typically leads to foreign capital outflows."
     },
     {
-      "title": "Rupee ends choppy day flat, all eyes turn to RBI policy outcome",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-ends-choppy-day-flat-all-eyes-turn-to-rbi-policy-outcome/articleshow/136414073.cms",
+      "title": "Oil slips for third session on concerns about rising supplies, US economy",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy/articleshow/136512342.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T10:42:57+00:00",
-      "summary": "The Indian rupee ended the trading day at 92.96 against the dollar, impacted by a range of factors in a volatile market. Traders noted that lower trading volumes exaggerated minor fluctuations in currency value. Analysts are anticipating a hawkish rate hike from the Reserve Bank of India in its next",
-      "sentiment": "neutral",
-      "reason": "Market awaits crucial RBI policy decision without clear direction."
-    },
-    {
-      "title": "From Covid-era cuts to inflation battles: RBI’s repo rate journey since 2020",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/from-covid-era-cuts-to-inflation-battles-rbis-repo-rate-journey-since-2020/slideshow/136412448.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T09:47:49+00:00",
-      "summary": "The RBI has shifted between monetary easing and tightening since 2020, taking the repo rate from 4% during the pandemic to 6.50% in 2023 before a series of cuts and a subsequent hike.",
-      "sentiment": "neutral",
-      "reason": "Historical review of interest rates provides no immediate market catalyst."
-    },
-    {
-      "title": "Cryptocurrency crash: Bitcoin nosedives 11%, drops below $54,000 after US tech companies sound quantum security alarm",
-      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/cryptocurrency-crash-bitcoin-sinks-5-drops-below-56000-after-us-tech-companies-sound-quantum-security-alarm/articleshow/136411558.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T09:24:35+00:00",
-      "summary": "Bitcoin plunged 11% to a two-year low, falling below $54,000, while ether and other major cryptocurrencies also declined sharply. The sell-off followed a joint call by OpenAI, Anthropic, Microsoft and Google urging organisations to adopt post-quantum cryptography, fuelling concerns over blockchain s",
-      "sentiment": "bearish",
-      "reason": "Global crypto crash and tech security fears weigh on risk sentiment."
-    },
-    {
-      "title": "India bonds steady before RBI policy verdict",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-before-rbi-policy-verdict/articleshow/136407421.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-03T07:38:43+00:00",
-      "summary": "Indian government bonds exhibited stability as traders prepared for the Reserve Bank of India's upcoming policy decision. The Reserve Bank is expected to raise rates for the second consecutive meeting in the near future. Global market conditions, including rising US Treasury yields and Brent crude p",
-      "sentiment": "neutral",
-      "reason": "Bond yields stable as traders await central bank announcement."
-    },
-    {
-      "title": "India targets $1 trillion exports in FY27, eyes 16% growth against 3% global trade expansion: Piyush Goyal at Global Technology Summit",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-targets-1-trillion-exports-in-fy27-eyes-16-growth-against-3-global-trade-expansion-piyush-goyal-at-global-technology-summit/articleshow/136437084.cms",
-      "source": "Economic Times - Economy",
-      "published_at": "2026-12-04T00:57:03+00:00",
-      "summary": "India has set an ambitious target of achieving USD 1 trillion in exports this financial year. The country expects a growth rate of 16%, significantly higher than the global trade growth rate. India has signed nine Free Trade Agreements, providing access to markets worth USD 60 trillion. Furthermore,",
+      "published_at": "2026-12-07T02:01:06+00:00",
+      "summary": "Oil prices have been on a downward trend for three consecutive days, as investors reevaluate supply improvements alongside economic uncertainties. Both Brent crude futures and US West Texas Intermediate show declines, primarily influenced by increased crude inventories. In an effort to boost demand ",
       "sentiment": "bullish",
-      "reason": "Ambitious export targets signal strong long-term economic growth potential."
+      "reason": "Falling oil prices benefit India's oil-importing economy and lower inflation."
     },
     {
-      "title": "India, US trade pact: Piyush Goyal says tariff rates matter less than securing better market access",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-pact-piyush-goyal-says-tariff-rates-matter-less-than-securing-better-market-access/articleshow/136432992.cms",
-      "source": "Economic Times - Economy",
-      "published_at": "2026-12-03T19:16:48+00:00",
-      "summary": "The Indian Commerce and Industry Minister Piyush Goyal stated that India and the US are nearing a trade agreement. Previous attempts to finalize the deal were impacted by changing circumstances in the US policy framework. Goyal emphasized the importance of obtaining a preferential rate of duty for I",
+      "title": "Stock Market Highlights: Sensex ends 468 pts higher, Nifty above 25,800; TCS jumps 4%, JSW Steel 3%",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T01:40:01+00:00",
+      "summary": "",
       "sentiment": "bullish",
-      "reason": "Better US market access supports export-oriented Indian sectors."
+      "reason": "Sensex and Nifty closed significantly higher with strong stock gains."
     },
     {
-      "title": "Prolonged El Nino may keep milk, pulses, eggs and meat inflation elevated in India: Report",
-      "url": "https://economictimes.indiatimes.com/news/economy/agriculture/prolonged-el-nino-may-keep-milk-pulses-eggs-and-meat-inflation-elevated-in-india-report/articleshow/136412462.cms",
-      "source": "Economic Times - Economy",
-      "published_at": "2026-12-03T09:58:37+00:00",
-      "summary": "Prolonged El Nino conditions and weak agricultural output may lead to higher food inflation in India. Milk inflation is already accelerating due to rising production costs, despite seasonal production. Egg and poultry prices are under pressure from declining maize and soybean production, affecting f",
+      "title": "Global Market Today: Asian stocks erase early gains as investors assess AI bubble fears, Fed outlook",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-as-investors-assess-ai-bubble-fears-fed-outlook/articleshow/136511773.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-07T00:55:52+00:00",
+      "summary": "MSCI Inc.’s Asia Pacific equities gauge slipped 0.2%, as gauges in South Korea and Japan turned lower. Futures for the Nasdaq 100 Index dipped 0.2% ahead of the launch of extended US stock trading hours.",
       "sentiment": "bearish",
-      "reason": "Persistent food inflation risks dampening consumer demand and margins."
+      "reason": "AI bubble fears and cautious Fed outlook weigh on sentiment."
+    },
+    {
+      "title": "India's coffee exports jump 22% on strong robusta and instant coffee demand",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/indias-coffee-exports-jump-22-pc-on-strong-robusta-and-instant-coffee-demand/articleshow/136525044.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-07T10:42:17+00:00",
+      "summary": "India's coffee exports rose significantly, reaching 4.28 lakh tonnes from January to November. This growth was primarily driven by robusta and instant coffee shipments. Value-wise, total exports increased to Rs 19,339 crore, although unit price realization decreased. Europe remains the leading marke",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "Budget should avoid major tax changes, ensure policy continuity; LTCG may be cut to 10%: HSBC's Pranjul Bhandari",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/budget-should-avoid-major-tax-changes-ensure-policy-continuity-ltcg-may-be-cut-to-10-hsbcs-pranjul-bhandari/articleshow/136522558.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-07T09:47:17+00:00",
+      "summary": "Pranjul Bhandari from HSBC highlights the importance of macroeconomic stability in the forthcoming Union Budget. She suggests that maintaining fiscal discipline will help keep borrowing costs low, encouraging private investments. The potential reduction of long-term capital gains tax will need caref",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "RBI unlikely to hike rates in February, may maintain prolonged pause: HSBC Chief India Economist Pranjul Bhandari",
+      "url": "https://economictimes.indiatimes.com/news/economy/indicators/rbi-unlikely-to-hike-rates-in-february-may-maintain-prolonged-pause-hsbc-chief-india-economist-pranjul-bhandari/articleshow/136520072.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-07T08:32:14+00:00",
+      "summary": "The RBI is likely to maintain a prolonged pause on interest rates at its February policy meeting despite elevated inflation and resilient economic growth, HSBC's Pranjul Bhandari said. With food prices driving much of the inflation, she believes the government must take the lead through open market ",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "India, Canada set to finalise ambitious trade deal during Modi-Carney talks this week",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-canada-set-to-finalise-ambitious-trade-deal-during-modi-carney-talks-this-week/articleshow/136520033.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-07T08:20:41+00:00",
+      "summary": "Indian Prime Minister Narendra Modi's upcoming trip to Canada aims to solidify a wide-ranging economic partnership agreement. Negotiations will delve into energy, trade, and defense cooperation, with a goal to ramp up annual trade to USD 70 billion by 2030. Recent diplomatic frictions are on the age",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "RBI's jumbo hike makes economists lift their India peak rate forecasts",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/rbis-jumbo-hike-makes-economists-lift-their-india-peak-rate-forecasts/articleshow/136515113.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-07T04:53:04+00:00",
+      "summary": "The RBI’s surprise 50-basis-point repo rate hike to 6% has prompted economists to raise their terminal rate forecasts to 6.50%, signalling a potentially prolonged monetary tightening cycle. BofA Global Research, Capital Economics and Axis Bank expect further rate increases amid persistent inflationa",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "Tariff worries fail to dull US market's pull for Indian exporters",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/tariff-worries-fail-to-dull-us-markets-pull-for-indian-exporters/articleshow/136507154.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-06T18:43:18+00:00",
+      "summary": "Indian exporters are increasingly focusing on the American market due to its potential for large volume orders. This demand is driven by the high purchasing power of US consumers and their consumption-oriented economy. Competition from countries like China and Vietnam exists, but US orders tend to b",
+      "sentiment": "neutral",
+      "reason": ""
     }
   ]
 }
