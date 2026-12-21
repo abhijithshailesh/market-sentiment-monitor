@@ -1,264 +1,237 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T08:41:15.510541Z",
-  "overall_sentiment": "bullish",
-  "summary": "Indian markets are displaying strong upward momentum today, driven by positive global cues, robust Wall Street tech rallies, and encouraging domestic developments like the India-EU Free Trade Agreement. Key benchmark indices like the Sensex and Nifty are seeing solid gains, supported by technical breakouts and stellar performances in PSU bank and pharma stocks. While lingering headwinds from rising oil prices, global interest rate hikes, and regulatory updates persist, the dominant investor appetite and strong foreign inflows keep the overall market mood optimistic.",
-  "bullish_count": 13,
-  "bearish_count": 5,
-  "neutral_count": 10,
-  "headline_count": 28,
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:30:46.018562Z",
+  "overall_sentiment": "neutral",
+  "summary": "AI summary unavailable — see raw headlines below.",
+  "bullish_count": 3,
+  "bearish_count": 2,
+  "neutral_count": 20,
+  "headline_count": 25,
   "headlines": [
     {
-      "title": "Rs 1 crore to over Rs 13 crore: India's 10 biggest wealth creators",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/rs-1-crore-to-over-rs-13-crore-indias-10-biggest-wealth-creators/videoshow/136842704.cms",
+      "title": "Stocks to buy: Jefferies lists HDFC Bank, Groww among its 10 top stock picks for 2027",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-jefferies-lists-hdfc-bank-groww-among-its-10-top-stock-picks-for-2027/slideshow/136914992.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T06:57:02+00:00",
+      "published_at": "2026-12-21T07:24:37+00:00",
+      "summary": "Jefferies expects Nifty 50 to reach 29,500 by December 2027 and names HDFC Bank, Bharti Airtel, Eternal and Groww among its 10 preferred stock picks for the year.",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "Stocks to buy in 2027: HDFC Bank, Nestle, and 4 others with up to 36% upside potential. Own any?",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-hdfc-bank-nestle-and-4-others-with-up-to-36-upside-potential-own-any/slideshow/136914445.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-21T07:13:40+00:00",
+      "summary": "Nirmal Bang remains bullish on six stocks across banking, consumer goods, electronics, metals, rental services and pharmaceuticals, citing earnings growth, strong business fundamentals and structural opportunities, with potential upside of up to 36%.",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "India bonds tread water; oil rally keeps traders wary",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-tread-water-oil-rally-keeps-traders-wary/articleshow/136913797.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-21T07:03:23+00:00",
+      "summary": "Indian government bonds remained range-bound on Monday as elevated oil prices and central bank policy minutes kept investors cautious. Brent crude held above $90 after regional attacks, stoking worries over import costs, the rupee and inflation. November retail inflation rose to 6.17%, above the tar",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "General Mills Stock: Is the worst behind? Analysts see value despite four years of losses",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/general-mills-stock-is-the-worst-behind-analysts-see-value-despite-four-years-of-losses/slideshow/136914239.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-21T06:28:59+00:00",
+      "summary": "General Mills shares are down about 35% year-to-date, heading for a fourth straight annual decline as falling sales volumes, input-cost inflation and margin pressure weigh.",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "Global markets brace for volatile 2027: 5 key themes investors should watch",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/global-markets-brace-for-volatile-2027-5-key-themes-investors-should-watch/slideshow/136911827.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-21T05:25:18+00:00",
+      "summary": "Global markets face a volatile 2027 as geopolitical tensions, inflation, rising interest rates and recession fears cloud the outlook. Investors will track US inflation data and key economic indicators from China and Japan.",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "Rupee rises 14 paise to 92.24 against US dollar in early trade",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-14-paise-to-92-24-against-us-dollar-in-early-trade/articleshow/136910574.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-21T04:47:39+00:00",
+      "summary": "The rupee rose 14 paise to 92.24 against the US dollar in early Monday trading, aided by inflows, despite concerns over higher oil prices, a stronger dollar and possible Federal Reserve rate hikes. Foreign investor purchases may offer support, while the dollar index and Brent crude futures climbed. ",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "Raymond, KSH International among 5 smallcap stocks that turned every Rs 1 lakh into over Rs 2 lakh in 2026",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/raymond-ksh-international-among-5-smallcap-stocks-that-turned-every-rs-1-lakh-into-over-rs-2-lakh-in-2026/slideshow/136911119.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-21T04:42:55+00:00",
+      "summary": "Smallcap stocks have outperformed midcaps in 2026, with five companies delivering over 100% returns. Bliss GVS Pharma topped the list, multiplying Rs 1 lakh into Rs 4.63 lakh.",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "Yes Bank among 5 stocks showing RSI trending up. Do you own any?",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/yes-bank-among-5-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/136910445.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-21T04:24:42+00:00",
+      "summary": "On 21 December, the RSI Trending Up scan flagged five Nifty500 stocks that gained over 3.5%, based on StockEdge data. Each saw its RSI cross above 50 from below, a sign of strengthening price momentum.",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "Gold &amp; silver gain as dollar retreats; US inflation data, Fed rate outlook in focus: Gold Silver Rates Live Updates",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-21-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136910117.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-21T04:16:17+00:00",
       "summary": "",
-      "sentiment": "bullish",
-      "reason": "Highlighting major wealth creation boosts overall market confidence."
-    },
-    {
-      "title": "India bonds sink further on oil spike, supply glut",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-sink-further-on-oil-spike-supply-glut/articleshow/136841491.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T06:12:28+00:00",
-      "summary": "Indian government bond yields rose for a third session as investors prepared for a debt sale. Tanker attacks and higher oil prices raised concerns about import costs, rupee pressure and inflation. November inflation hit 6.17%, above the Reserve Bank of India's target band for a second month. Cash ou",
-      "sentiment": "bearish",
-      "reason": "Rising oil prices and bond sinks negatively impact equities."
-    },
-    {
-      "title": "Multibagger IPOs: 11 stocks deliver up to 200% gains in 2026; do you own any?",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibagger-ipos-11-stocks-deliver-up-to-200-gains-in-2026-do-you-own-any/slideshow/136841388.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T05:58:16+00:00",
-      "summary": "Prime Database reported that 11 companies listed in 2026 have gained more than 100% from their IPO prices. Indo-MIM topped the group, climbing 199.16% to an adjusted market price of Rs 1,450.95 from Rs 485. Shadowfax Technologies rose 163.23%, while Technocraft Ventures advanced 161.32%. Omnitech En",
-      "sentiment": "bullish",
-      "reason": "High IPO returns signal strong investor appetite and liquidity."
-    },
-    {
-      "title": "Sumitomo Chemical India among 4 stocks showing RSI Trending Up",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sumitomo-chemical-india-among-4-stocks-showing-rsi-trending-up/slideshow/136841059.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T05:52:58+00:00",
-      "summary": "“RSI trending up” means that the Relative Strength Index (RSI) values are increasing, indicating strengthening momentum in the stock's price. The RSI is a technical indicator commonly used by traders to assess price momentum and trend strength.",
-      "sentiment": "bullish",
-      "reason": "Technical momentum indicates potential upward price movement."
-    },
-    {
-      "title": "Why did BlackBerry stock fall in after-hours trading despite earnings beat?",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/why-did-blackberry-stock-fall-in-after-hours-trading-despite-earnings-beat/slideshow/136839963.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T04:48:17+00:00",
-      "summary": "BlackBerry beat quarterly earnings estimates as revenue rose 15% and adjusted EBITDA surged 81%, driven by QNX growth. However, shares fell after hours amid weaker fourth-quarter revenue guidance and communication challenges.",
       "sentiment": "neutral",
-      "reason": "Foreign stock movement has minimal direct impact on Sensex."
+      "reason": ""
     },
     {
-      "title": "Rupee rises 12 paise to 92.15 against US dollar in early trade",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-rises-12-paise-to-92-15-against-us-dollar-in-early-trade/articleshow/136839436.cms",
+      "title": "Rajiv Jain’s GQG faces test of conviction after $41 billion exodus",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rajiv-jains-gqg-faces-test-of-conviction-after-41-billion-exodus/articleshow/136909989.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T04:31:46+00:00",
-      "summary": "The rupee rose 12 paise to 92.15 against the dollar early Friday. Traders cited trade prospects and fund inflows, though dollar strength capped gains. Pabari forecast USD/INR would stay range-bound, with support at 91.80–92.00 and resistance at 93.20–93.50. Brent crude and the dollar index edged low",
-      "sentiment": "bullish",
-      "reason": "Stronger rupee lowers import costs and attracts foreign inflows."
-    },
-    {
-      "title": "ITC among 4 stocks closed above VWAP. Do you own any?",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/itc-among-4-stocks-closed-above-vwap-do-you-own-any/slideshow/136839461.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T04:11:01+00:00",
-      "summary": "Four Nifty500 stocks, including BLS International Services, ITC, Ather Energy and Syrma SGS Technology, closed more than 2% above their respective VWAPs on December 17, according to StockEdge data.",
-      "sentiment": "bullish",
-      "reason": "Trading above VWAP indicates institutional buying interest."
-    },
-    {
-      "title": "APL Apollo Tubes among 5 stocks flashing White Marubozu signal",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/apl-apollo-tubes-among-5-stocks-flashing-white-marubozu-signal/slideshow/136839153.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T04:09:34+00:00",
-      "summary": "A White Marubozu is a bullish candlestick pattern in technical analysis that occurs when the opening price is the lowest for a given period and the closing price is the highest.",
-      "sentiment": "bullish",
-      "reason": "White Marubozu candle signals strong bullish continuation."
-    },
-    {
-      "title": "Positive Breakout: These 5 stocks closed above their 200-DMAs",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-5-stocks-closed-above-their-200-dmas/slideshow/136838234.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T03:05:02+00:00",
-      "summary": "Five Nifty500 stocks gained over 1% and closed above their 200-day moving averages on December 17, according to StockEdge's technical scan.",
-      "sentiment": "bullish",
-      "reason": "Stocks crossing 200-DMAs signal strong technical momentum."
-    },
-    {
-      "title": "Oil slips but Middle East tanker attacks reboot risk premium",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T02:08:05+00:00",
-      "summary": "Oil prices eased Friday but stayed on course for weekly gains as Iranian tanker attacks fueled supply concerns. Brent and US crude futures dipped after sharp increases over the prior two sessions. Iran struck at least eight tankers near Iraq’s Basra port Thursday, prompting crew evacuations; analyst",
-      "sentiment": "bearish",
-      "reason": "Rising geopolitical risks in the Middle East elevate crude prices."
-    },
-    {
-      "title": "Gold poised for second weekly fall as Fed rate concerns loom",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T02:05:46+00:00",
-      "summary": "Gold fell Friday, extending weekly losses as inflation raised expectations for more Federal Reserve rate hikes. Spot prices declined as traders put the odds of a January US increase at 84% after jobless claims fell. Beth Hammack backed tightening, while claims data suggested payrolls could rebound a",
+      "published_at": "2026-12-21T04:15:38+00:00",
+      "summary": "GQG Partners co-founder Rajiv Jain is holding his bullish AI positions after a year in which he first shunned tech stocks as they soared, then bought heavily over the summer ahead of a sharp selloff.",
       "sentiment": "neutral",
-      "reason": "Global gold trends have minimal direct impact on domestic equities."
+      "reason": ""
     },
     {
-      "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms",
+      "title": "Groww among 5 stocks showing White Marubozu Pattern",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/groww-among-5-stocks-showing-white-marubozu-pattern/slideshow/136910157.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T02:03:18+00:00",
-      "summary": "The yen remained close to a four-month low as investors waited for the Bank of Japan’s policy announcement, with an expected rate increase drawing attention to future guidance. The dollar index extended its gains to an eighth week amid expectations of tighter Federal Reserve policy and safe-haven de",
+      "published_at": "2026-12-21T04:09:55+00:00",
+      "summary": "Five Nifty200 stocks appeared on StockEdge's White Marubozu bullish scanner on December 21, indicating strong buying momentum during the session. Sun Pharma, Cipla and Bank of India were among the stocks showing the candlestick pattern.",
       "sentiment": "neutral",
-      "reason": "Currency fluctuations driven by foreign central banks indirectly affect capital flows."
+      "reason": ""
     },
     {
-      "title": "Bank of England holds rates, says February hike ‘possible’",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/bank-of-england-holds-rates-says-february-hike-possible/articleshow/136837233.cms",
+      "title": "Positive Trend: BSE among 6 stocks that closed above VWAP",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-trend-bse-among-6-stocks-that-closed-above-vwap/slideshow/136909608.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T02:00:22+00:00",
-      "summary": "Bank of England held rates at 4% after data this week reduced pressure for hikes. Governor Andrew Bailey said policymakers might raise rates in February, prompting markets to shift expectations. The bank cut its forecast for next year's peak inflation to 4%, citing fuel costs. Members debated wage a",
+      "published_at": "2026-12-21T03:21:30+00:00",
+      "summary": "Six Nifty500 stocks closed over 2% above their respective Volume-Weighted Average Prices (VWAPs) on December 21, according to StockEdge's technical scan data, signalling positive price action.",
       "sentiment": "neutral",
-      "reason": "UK monetary policy has indirect global spillover effects."
+      "reason": ""
     },
     {
-      "title": "ECB raises interest rates again under ‘cloud of uncertainty’",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/ecb-raises-interest-rates-again-under-cloud-of-uncertainty/articleshow/136837019.cms",
+      "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/136909241.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T01:36:08+00:00",
-      "summary": "The European Central Bank raised its deposit rate by 25 basis points to 2.75% on Thursday. The move aimed to curb inflation, which reached 4% this autumn amid energy costs and conflict in the Middle East. Christine Lagarde said inflation risks remained to the upside but had become more balanced amid",
-      "sentiment": "bearish",
-      "reason": "Persistent rate hikes globally can dampen emerging market sentiment."
+      "published_at": "2026-12-21T02:58:56+00:00",
+      "summary": "Four Nifty500 stocks closed above their respective 200-day moving averages on December 18, signalling a potential positive trend, according to StockEdge's technical scan data.",
+      "sentiment": "neutral",
+      "reason": ""
     },
     {
-      "title": "Stock Market Live Updates: Sensex gains 200 points, Nifty above 25,750; PSU bank, pharma stocks rally",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-pv-adani-enterprises-share-price-18-december-2026/liveblog/136837045.cms",
+      "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T01:30:01+00:00",
+      "published_at": "2026-12-21T02:05:39+00:00",
+      "summary": "Oil prices climbed on Monday as attacks on regional energy infrastructure and tankers intensified concerns over supply and shipping. Brent rose 0.53% to $90.50, while February WTI futures added 0.62% to $81.19 a barrel. Both benchmarks advanced last week amid Iranian and Houthi attacks, with risks a",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "Dollar off highs but supported as traders prepare to stand down for holidays",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-off-highs-but-supported-as-traders-prepare-to-stand-down-for-holidays/articleshow/136908187.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-21T02:03:09+00:00",
+      "summary": "The dollar eased from recent highs Monday but remained supported as traders awaited inflation data and central-bank minutes. The euro and pound edged higher; the yen gained, while Australian and New Zealand dollars barely moved. Fed remarks and firm inflation bolstered the US currency. Markets watch",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "Gold rises as markets await US inflation data for Fed rate clues",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-rises-as-markets-await-us-inflation-data-for-fed-rate-clues/articleshow/136908124.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-21T02:01:00+00:00",
+      "summary": "Gold rose 0.6 per cent in Asia on Monday after a 1 per cent previous-session fall, while US futures gained 0.5 per cent. Bullion remained nearly 2 per cent lower for the week. Investors awaited Wednesday’s US PCE inflation data, as traders saw an 84 per cent chance of a January rate hike. Fed offici",
+      "sentiment": "neutral",
+      "reason": ""
+    },
+    {
+      "title": "Stock Market Live Updates: Sensex drops over 500 pts, Nifty below 25,550; PSU bank stocks lead losses",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-indigo-share-price-21-december-2026/liveblog/136907994.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-21T01:41:25+00:00",
       "summary": "",
-      "sentiment": "bullish",
-      "reason": "Direct indices gain with positive sectoral rallies in PSU banks."
-    },
-    {
-      "title": "Global Market Today: Asian stocks gain on AI trade bounce, bonds drop",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-ai-trade-bounce-bonds-drop/articleshow/136836527.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-18T00:48:11+00:00",
-      "summary": "Asian shares advanced as AI optimism followed gains in US tech stocks. Nvidia rose after Lutnick defended diversion handling, while Micron fell as its revenue forecast disappointed investors. The yen held near 161.50 per dollar ahead of Friday’s expected Bank of Japan rate increase. Oil hovered near",
-      "sentiment": "bullish",
-      "reason": "Positive Asian cues and tech momentum improve broader risk appetite."
-    },
-    {
-      "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/european-central-bank-raises-rates-by-a-quarter-point-to-contain-inflation-intensified-by-iran-war/articleshow/136827082.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-17T15:48:47+00:00",
-      "summary": "ECB raised rates to 2.75% as energy costs sustained inflation after Iran's war began. Christine Lagarde said future decisions would depend on data, leaving another increase possible but uncertain. Eurozone activity was slowing, while November inflation reached 3.7%, above the bank's 2% target. Oil p",
       "sentiment": "bearish",
-      "reason": "Global rate hikes and geopolitical tensions negatively impact emerging markets."
+      "reason": "Sensex drops sharply with heavy losses in PSU banks."
     },
     {
-      "title": "Brokerage houses Anand Rathi, Centrum, others bullish on Shalimar Paints",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerage-houses-anand-rathi-centrum-others-bullish-on-shalimar-paints/articleshow/136826842.cms",
+      "title": "Fed to look beyond moderation in preferred inflation gauge",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/inflation-cools-but-feds-rate-hikes-on-track/articleshow/136907810.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-17T15:38:11+00:00",
-      "summary": "Brokerages recommend Shalimar Paints, forecasting roughly 18–20% upside and citing company developments, market signals and merger potential. Anand Rathi, Centrum, SafeInvex and Lakshmishree feature in the assessments, with targets largely between Rs 155 and Rs 175; Anand Rathi sets Rs 168, while La",
-      "sentiment": "bullish",
-      "reason": "Brokerage bullishness typically drives short-term buying in specific stocks."
-    },
-    {
-      "title": "Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/aavishkaar-india-micro-venture-capital-fund-settles-sebi-case-pays-rs-10-87-lakh/articleshow/136826063.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-17T15:33:25+00:00",
-      "summary": "Aavishkaar India Micro Venture Capital Fund settled with Sebi after its scheme, expired in August 2019, was liquidated and distributed only in July 2024. It paid Rs 10.87 lakh to resolve alleged violations without admitting or denying Sebi’s findings. Separately, Stakeboat Capital Trust II, its mana",
+      "published_at": "2026-12-21T01:23:52+00:00",
+      "summary": "US inflation is forecast to cool in November but stay above the Federal Reserve’s target, with policymakers tracking energy costs, tariffs, demand and a surge in AI investment. In Asia, Tokyo inflation could climb as traders assess policy decisions and semiconductor figures. European markets await c",
       "sentiment": "neutral",
-      "reason": "Regulatory settlement is a routine corporate legal matter."
+      "reason": "Fed policy stance remains watchful on inflation gauges."
     },
     {
-      "title": "Why US stocks are rising: Nasdaq, S&amp;P surge over 2% as chip stocks extend rally",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-open-higher-on-chips-boost-lutnick-testimony-in-focus/articleshow/136825544.cms",
+      "title": "Pernod Ricard's Indian subsidiary confidentially files for IPO: Reports",
+      "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/pernod-ricards-indian-subsidiary-confidentially-files-for-ipo-reports/articleshow/136907714.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-17T14:39:21+00:00",
-      "summary": "US stocks rallied on Thursday, with the S&amp;P 500 and Nasdaq gaining over 2% as semiconductor shares extended their recovery. Nvidia surged 8.5%, while investors tracked Commerce Secretary Howard Lutnick's Senate testimony on chip exports to China. Moderna jumped on positive cancer vaccine trial r",
+      "published_at": "2026-12-21T01:05:27+00:00",
+      "summary": "Pernod Ricard’s Indian subsidiary has confidentially submitted draft IPO papers to India’s market regulator, a filing confirmed by a newspaper notice. Bloomberg earlier reported the listing could raise up to $1 billion, though the notice gave no further details and the company was unavailable for co",
       "sentiment": "bullish",
-      "reason": "Strong US tech rally often boosts Asian and Indian markets positively."
+      "reason": "Pernod Ricard India IPO filing boosts market liquidity."
     },
     {
-      "title": "US Stock Market Highlights: Nasdaq rockets 4%, S&amp;P 3% as tech leads market rebound",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-accenture-micron-nvidia-broadcom-intel-amd-chip-earnings-wall-street-futures-treasury-yield-fed-rate-hike-jobless-claims-housing-data-brent-oil-price-news-17th-december-2026/liveblog/136823094.cms",
+      "title": "Global Market Today: Asian stocks open higher following Wall Street gains",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains/articleshow/136907602.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-17T13:06:35+00:00",
-      "summary": "",
+      "published_at": "2026-12-21T00:49:54+00:00",
+      "summary": "Asian equities climbed after Wall Street advanced, with positive artificial intelligence news lifting regional sentiment. Investors mostly ignored proposed US export controls, though analysts warned that restrictions on chip sales to China could pressure stocks. Brent crude remained above $90, while",
       "sentiment": "bullish",
-      "reason": "Wall Street surge lifts global risk appetite, aiding Indian equities."
+      "reason": "Positive global cues from Wall Street lift sentiment."
     },
     {
-      "title": "India-EU FTA: Key concessions, safeguards &amp; opportunities for India from the ‘mother of all trade deals’",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-fta-key-concessions-safeguards-amp-opportunities-for-india-from-the-mother-of-all-trade-deals/slideshow/136823358.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-17T13:05:08+00:00",
-      "summary": "India and the European Union signed a landmark free trade agreement, granting preferential access across 97% of India's tariff lines. The deal offers zero tariffs on 91% of Indian exports from Day 1, while opening opportunities across manufacturing, agriculture and services.",
-      "sentiment": "bullish",
-      "reason": "Trade deals offer long-term economic growth and sector-specific optimism."
-    },
-    {
-      "title": "How the Government of India’s top 10 stock holdings performed in 2026 so far",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/how-the-government-of-indias-top-10-stock-holdings-performed-in-2026-so-far/slideshow/136822504.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-17T12:47:06+00:00",
-      "summary": "The President of India's portfolio spans 77 listed companies valued at over Rs 40.6 lakh crore. SBI and LIC lead the top holdings, while defence, banking, power and energy stocks dominate. Union Bank leads the top 10 with 29.54% gains in 2026.",
-      "sentiment": "neutral",
-      "reason": "Government stock performance review is informative but lacks actionable momentum."
-    },
-    {
-      "title": "Third Vande Bharat for Kashmir! Train crosses Chenab Bridge ahead of flag-off",
-      "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/third-vande-bharat-for-kashmir-train-crosses-chenab-bridge-ahead-of-flag-off/videoshow/136838780.cms",
+      "title": "FM Sitharaman tables three GST amendment bills in Lok Sabha to simplify tax compliance",
+      "url": "https://economictimes.indiatimes.com/news/economy/policy/fm-sitharaman-tables-three-gst-amendment-bills-in-lok-sabha-to-simplify-tax-compliance/articleshow/136916253.cms",
       "source": "Economic Times - Economy",
-      "published_at": "2026-12-18T03:47:02+00:00",
-      "summary": "",
-      "sentiment": "neutral",
-      "reason": "Infrastructure progress is positive long-term but has limited near-term market impact."
+      "published_at": "2026-12-21T08:52:48+00:00",
+      "summary": "Finance Minister Nirmala Sitharaman on Monday tabled three GST amendment Bills in the Lok Sabha, following recommendations made by the GST Council at its October meeting. The proposed changes focus on simplifying tax compliance, easing procedures and reducing disputes rather than changing tax rates.",
+      "sentiment": "bullish",
+      "reason": "GST amendment bills aim to simplify tax compliance."
     },
     {
-      "title": "BSE seeks Adani Enterprises' response over reports of airline venture",
-      "url": "https://www.business-standard.com/companies/news/bse-seeks-adani-enterprises-response-over-reports-of-airline-venture-126121800317_1.html",
-      "source": "Business Standard",
-      "published_at": "2026-12-18T06:59:46+00:00",
-      "summary": "BSE has sought a response from the company following a Reuters report that the Adani Group was exploring a partnership with IndiGo co-founder Rakesh Gangwal for its entry into the airline industry",
+      "title": "Mumbai civic body BMC eyes foreign bonds to fund infrastructure push",
+      "url": "https://economictimes.indiatimes.com/news/economy/infrastructure/mumbai-civic-body-bmc-eyes-foreign-bonds-to-fund-infrastructure-push/articleshow/136908213.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-21T02:03:48+00:00",
+      "summary": "Mumbai’s Brihanmumbai Municipal Corporation is considering borrowing in foreign currencies and using infrastructure trusts to finance infrastructure projects. Commissioner Ashwini Bhide said offshore fundraising would come later, potentially across tranches, as project costs outpace revenue over fiv",
       "sentiment": "neutral",
-      "reason": "Corporate query lacks immediate broader market direction impact."
+      "reason": "BMC considering foreign bonds for infrastructure funding."
     },
     {
-      "title": "Fee squeeze leaves bankers with little to cheer amid India's IPO boom",
-      "url": "https://www.business-standard.com/finance/news/fee-squeeze-leaves-bankers-with-little-to-cheer-amid-india-s-ipo-boom-126121800308_1.html",
-      "source": "Business Standard",
-      "published_at": "2026-12-18T06:14:23+00:00",
-      "summary": "The fee share dropped to 1.03% of total ECM proceeds in India this year from 1.16% in 2025, according to London Stock Exchange Group's data",
+      "title": "Mumbai civic body BMC eyes foreign bonds to fund infrastructure push",
+      "url": "https://economictimes.indiatimes.com/news/economy/finance/mumbai-civic-body-bmc-eyes-foreign-bonds-to-fund-infrastructure-push/articleshow/136908127.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-21T02:03:48+00:00",
+      "summary": "Mumbai’s Brihanmumbai Municipal Corporation is considering borrowing in foreign currencies and using infrastructure trusts to finance infrastructure projects. Commissioner Ashwini Bhide said offshore fundraising would come later, potentially across tranches, as project costs outpace revenue over fiv",
       "sentiment": "neutral",
-      "reason": "Banker fee pressures do not deter overall primary market momentum."
+      "reason": "BMC considering foreign bonds for infrastructure funding."
     },
     {
-      "title": "SEBI's GMP clampdown: Will retail IPO participation take a hit?",
-      "url": "https://www.business-standard.com/markets/news/sebi-s-gmp-clampdown-will-retail-ipo-participation-take-a-hit-126121800070_1.html",
+      "title": "India to host global FIU meet in February",
+      "url": "https://economictimes.indiatimes.com/news/economy/finance/india-to-host-global-fiu-meet-in-february/articleshow/136904449.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-20T19:41:42+00:00",
+      "summary": "India will host a global meeting of over 180 financial intelligence units in New Delhi in February 2027. The Egmont Group meetings will take place at Yashobhoomi, Dwarka, from February 8 to 11. Participants will discuss emerging issues and methods to combat money laundering and terrorist financing w",
+      "sentiment": "neutral",
+      "reason": "Hosting global FIU meet has negligible market impact."
+    },
+    {
+      "title": "Stock Market LIVE: Sensex at day's low, down 500 pts; Nifty below 25,600; SMIDs down 1%",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-21-nse-bse-sensex-today-nifty50-gift-nifty-crude-oil-prices-ipo-today-126122100053_1.html",
       "source": "Business Standard",
-      "published_at": "2026-12-18T02:20:55+00:00",
-      "summary": "Retail investor participation in IPOs has strengthened considerably in the post-Covid period. Average retail subscription, which stood at 1.95 times in 2015, rose to 22.49 times in 2026.",
+      "published_at": "2026-12-21T09:18:24+00:00",
+      "summary": "Sensex Today | Stock Market LIVE Updates Monday: In the broader markets, the Nifty MidCap 100 and the Nifty SmallCap 100 fell 1.13 per cent and 0.75 per cent, respectively",
       "sentiment": "bearish",
-      "reason": "Stricter regulations could dampen retail participation in upcoming IPOs."
-    },
-    {
-      "title": "Stock Market LIVE: Sensex stuck in range in choppy trade, Nifty tops 25,700; SMIDs trade mixed",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-18-nse-bse-sensex-today-nifty50-gift-nifty-oyo-share-price-atomberg-technologies-share-126121800062_1.html",
-      "source": "Business Standard",
-      "published_at": "2026-12-18T08:22:01+00:00",
-      "summary": "Sensex Today | Stock Market LIVE Updates Friday: In the broader markets, the Nifty MidCap 100 fell 0.04 per cent, while the Nifty SmallCap 100 rose 0.26 per cent",
-      "sentiment": "neutral",
-      "reason": "Choppy trade and mixed mid-caps reflect a consolidation phase."
+      "reason": "Indices falling sharply with broad market decline."
     }
   ]
 }
