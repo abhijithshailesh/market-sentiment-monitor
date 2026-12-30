@@ -1,228 +1,282 @@
 {
-  "date": "2026-12-29",
-  "generated_at": "2026-12-29T09:55:35.099591Z",
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T09:46:23.379475Z",
   "overall_sentiment": "mixed",
-  "summary": "Indian markets are experiencing a tug-of-war, with the Sensex and Nifty facing sharp intraday declines below the 25,200 mark due to heavy selling pressure, weak global tech leads, rising oil prices, and a depreciating rupee. However, domestic optimism is being sustained by strong industrial activity, favorable electronics sector policies, and positive technical momentum in select stocks. While macroeconomic headwinds and global geopolitical tensions are weighing on investor sentiment, pockets of strong retail participation and brokerage-backed multibagger picks continue to provide counterbalancing support.",
+  "summary": "Indian market sentiment today is caught in a tug-of-war between strong long-term brokerage optimism and immediate macroeconomic headwinds. While falling oil prices, positive 2027 outlook polls, and brokerage earnings upgrades for key domestic stocks are providing underlying support, the Sensex and Nifty have faced sharp intraday declines. These local losses are being pressured further by a surging US dollar, weak Asian equities, and regulatory anxieties surrounding cybersecurity and drought risks.",
   "bullish_count": 10,
-  "bearish_count": 9,
-  "neutral_count": 5,
-  "headline_count": 24,
+  "bearish_count": 8,
+  "neutral_count": 12,
+  "headline_count": 30,
   "headlines": [
     {
-      "title": "Motilal Oswal spots the next big winners for 2027! 10 stocks across 4 themes to buy",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/motilal-oswal-spots-the-next-big-winners-for-2027-10-stocks-across-4-themes-to-buy/slideshow/137130928.cms",
+      "title": "Softer oil, US yields buoy India bonds ahead of New Year",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/softer-oil-us-yields-buoy-india-bonds-ahead-of-new-year/articleshow/137164621.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T06:45:11+00:00",
-      "summary": "Motilal Oswal expects the Nifty to rise in 2027, with earnings per share forecast to grow 17%. Valuations stand at 18.6 times forward earnings, below the decade average, as the brokerage names ten stocks across four themes. BSE and RBL Bank represent financialisation, with target prices suggesting g",
+      "published_at": "2026-12-30T09:00:08+00:00",
+      "summary": "Indian government bonds advanced on Wednesday as lower crude prices and falling US Treasury yields lifted year-end sentiment. The benchmark yield dropped 2.5 basis points to 7.2782 per cent in morning trade, retreating from a three-week high. However, government spending approval raised borrowing co",
       "sentiment": "bullish",
-      "reason": "Brokerage recommendations for multi-baggers boost investor confidence."
+      "reason": "Lower oil prices and yields benefit Indian market sentiment."
     },
     {
-      "title": "NSE, Jio Platforms among 50 stocks to see lock-in expiries in January. Do you own any?",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/nse-jio-platforms-among-50-stocks-to-see-lock-in-expiries-in-january-do-you-own-any/slideshow/137130271.cms",
+      "title": "Rupee dips 2 paise to 93.65 against US dollar in early trade",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-dips-2-paise-to-93-65-against-us-dollar-in-early-trade/articleshow/137164467.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T06:18:56+00:00",
-      "summary": "Nuvama estimates about 50 Indian stocks will see pre-listing shareholder lock-ins expire in January 2027. Through March, 149 stocks are projected to unlock shares worth more than $100 billion. January names include SBI Funds Management, HDB Financial Services, Anthem Biosciences, Jio Platforms and N",
+      "published_at": "2026-12-30T08:56:10+00:00",
+      "summary": "The rupee slipped two paise to 93.65 against the US dollar in Wednesday’s morning trade. Rising tensions in the Middle East and Cuba weighed on sentiment, though equity gains and foreign inflows cushioned losses. The dollar index climbed to 106.8 on safe-haven demand, Fed tightening expectations and",
       "sentiment": "neutral",
-      "reason": "Lock-in expiries increase potential supply without guaranteed selling."
+      "reason": "Minor rupee fluctuation has negligible short-term market impact."
     },
     {
-      "title": "Alphabet Stock: Why Google parent shares are under pressure",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/alphabet-stock-why-google-parent-shares-are-under-pressure/slideshow/137130345.cms",
+      "title": "China issues $6 billion in special bonds for goods trade-in funds",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/china-issues-6-billion-in-special-bonds-for-goods-trade-in-funds/articleshow/137164410.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T06:05:12+00:00",
-      "summary": "Alphabet shares fell as investors questioned the returns on its heavy AI spending, with capital expenditure of roughly $200 billion weighing on free cash flow. Tighter US curbs on AI chip exports, due from January 1, and year-end profit-booking amid geopolitical tensions added to the pressure on tec",
-      "sentiment": "bearish",
-      "reason": "Global tech pressure can spill over to domestic tech stocks."
-    },
-    {
-      "title": "Higher US yields, oil drag India bonds in muted trade",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/higher-us-yields-oil-drag-india-bonds-in-muted-trade/articleshow/137128180.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T05:06:07+00:00",
-      "summary": "Indian government bonds weakened early Tuesday as rising US Treasury yields and crude oil prices pressured markets. Monday’s trading volume fell to a four-year low, with 118 billion rupees exchanged, CCIL data showed. Brent and 10-year US yields climbed, lifting the 2036 benchmark to 7.2843%. A stat",
-      "sentiment": "bearish",
-      "reason": "Higher US yields and oil prices pressure Indian macro stability."
-    },
-    {
-      "title": "USA Rare Earth stock jumps: What's driving the rally?",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/usa-rare-earth-stock-jumps-whats-driving-the-rally/slideshow/137128324.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T05:00:45+00:00",
-      "summary": "USA Rare Earth shares surged 13% amid renewed US-China trade tensions and potential Chinese export restrictions, boosting investor interest despite weak earnings, production challenges and ongoing commercialisation risks.",
+      "published_at": "2026-12-30T08:55:23+00:00",
+      "summary": "China has issued 40 billion yuan in bonds for 2027 to support consumer-goods replacement, equipment upgrades and public projects. The plan includes initial funding for the trade-in programme and upgrade initiatives, with about 49 billion yuan set aside for roughly 2,500 elevator and public-service p",
       "sentiment": "neutral",
-      "reason": "Global mining rally has minimal direct impact on domestic markets."
+      "reason": "China's bond issuance is primarily relevant to domestic Chinese markets."
     },
     {
-      "title": "Olectra Greentech among 4 stocks showing RSI Trending Up. Do you own any?",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/olectra-greentech-among-4-stocks-showing-rsi-trending-up-do-you-own-any/slideshow/137127965.cms",
+      "title": "South Korea blocks Naver's $11 billion takeover of crypto exchange operator",
+      "url": "https://economictimes.indiatimes.com/markets/cryptocurrency/crypto-news/south-korea-blocks-navers-11-billion-takeover-of-crypto-exchange-operator/articleshow/137164391.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T04:48:00+00:00",
-      "summary": "Four Nifty500 stocks that gained over 4.5% on December 28 featured in StockEdge's RSI Trending Up scan, as their Relative Strength Index crossed above 50 from below.",
-      "sentiment": "bullish",
-      "reason": "Technical RSI uptrend indicates positive momentum for specific stocks."
-    },
-    {
-      "title": "Dr. Reddy's Laboratories among 3 stocks showing White Marubozu Pattern. Do you own any?",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/dr-reddys-laboratories-among-3-stocks-showing-white-marubozu-pattern-do-you-own-any/slideshow/137127930.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T04:43:56+00:00",
-      "summary": "Endurance Technologies, UNO Minda and Dr Reddy's Laboratories featured on StockEdge's White Marubozu scan of the Nifty500. The bullish candlestick, with no upper shadow and little or no lower shadow, points to strong buying momentum through the session. Endurance led with a 5.03% gain, followed by U",
-      "sentiment": "bullish",
-      "reason": "White Marubozu pattern signals strong buying momentum in the stock."
-    },
-    {
-      "title": "Rupee falls 5 paise to 93.63 against US dollar in early trade",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-falls-5-paise-to-93-63-against-us-dollar-in-early-trade/articleshow/137127654.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T04:37:05+00:00",
-      "summary": "The rupee weakened five paise to 93.63 against the dollar in Tuesday’s early interbank trade, pressured by a stronger US currency, rising crude prices, geopolitical tensions, and losses in domestic equities. Brent crude stood at USD 91.33 per barrel and the dollar index at 106.45. The currency had c",
-      "sentiment": "bearish",
-      "reason": "Depreciating rupee raises imported inflation and FII outflow concerns."
-    },
-    {
-      "title": "Top 10 microcap stocks turn multibaggers with gains of up to 400% in 2026! How many do you have?",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-10-microcap-stocks-turn-multibaggers-with-gains-of-up-to-400-in-2026-how-many-do-you-have/slideshow/137127377.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T04:07:01+00:00",
-      "summary": "Ten Nifty Microcap 250 stocks delivered triple-digit gains in 2026, beating broader benchmarks. Sigma Advanced Systems led with a 403.67% rise, reflecting its defence, aerospace and technology services presence. Shilpa Medicare, Diamond Power Infrastructure and Aeroflex Industries advanced 197.45%, ",
-      "sentiment": "bullish",
-      "reason": "Microcap multibaggers signal strong retail risk appetite and momentum."
-    },
-    {
-      "title": "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say",
-      "url": "https://economictimes.indiatimes.com/markets/bonds/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say/articleshow/137126908.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T03:51:01+00:00",
-      "summary": "Union Bank of India is preparing to raise 100 billion rupees through infrastructure bonds next month, building on a previous 70-billion-rupee issue that offered a 7.94% annual coupon. The longer-term instruments help banks fund projects over matching tenures. Indian Bank and State Bank of India have",
+      "published_at": "2026-12-30T08:50:53+00:00",
+      "summary": "South Korea’s Fair Trade Commission blocked Naver Financial’s planned acquisition of Dunamu, operator of Upbit, citing competition risks. Announced in late 2025 at 15.1 trillion won ($11.34 billion), the deal raised concerns about the firms’ combined influence in crypto, payments, and search. Offici",
       "sentiment": "neutral",
-      "reason": "Routine infrastructure bond issuance by a public sector bank."
+      "reason": "Foreign regulatory block does not directly impact Indian equities."
     },
     {
-      "title": "Syrma SGS Technology among 6 stocks closing above VWAP",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/syrma-sgs-technology-among-6-stocks-closing-above-vwap/slideshow/137126854.cms",
+      "title": "Tata Motors PV and TCS among 6 Tata group stocks that fell over 20% in 2026. How many do you own?",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-motors-pv-and-tcs-among-6-tata-group-stocks-that-fell-over-20-in-2026-how-many-do-you-own/slideshow/137164791.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T03:28:03+00:00",
-      "summary": "Six Nifty500 stocks, including Syrma SGS Technology, Tenneco Clean Air India and eClerx Services, closed over 1.5% above their respective volume-weighted average prices (VWAPs) on December 28, according to StockEdge technical scan data. The scan highlights stocks that ended the session above their v",
-      "sentiment": "bullish",
-      "reason": "Technical strength above VWAP indicates buying interest."
+      "published_at": "2026-12-30T07:55:28+00:00",
+      "summary": "Tata Group stocks have faced a rough year, with six companies plunging over 20% in 2026. Tata Teleservices (Maharashtra), Rallis India and Tata Motors Passenger Vehicles led the declines, while the group's combined market capitalisation fell by Rs 3.01 lakh crore. Here is a detailed look at the bigg",
+      "sentiment": "bearish",
+      "reason": "Declining tech and auto stocks can weigh on local sentiment."
     },
     {
-      "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/positive-breakout-these-4-stocks-closed-above-their-200-dmas/slideshow/137126281.cms",
+      "title": "Micron shares fall 4.5% for seventh straight session: What's behind the decline?",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/micron-shares-fall-4-5-for-seventh-straight-session-whats-behind-the-decline/slideshow/137161445.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T02:53:34+00:00",
-      "summary": "Four Nifty500 stocks, including Yes Bank, eClerx Services, PG Electroplast and Emami, gained over 1.5% and closed above their respective 200-day moving averages on December 28, according to StockEdge's technical scan data. The breakout signals a potential improvement in their long-term price trends.",
-      "sentiment": "bullish",
-      "reason": "Crossing 200-DMAs signals positive medium-term trend continuation."
-    },
-    {
-      "title": "Gold inches higher as investors await Fed minutes for rate clues",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-inches-higher-as-investors-await-fed-minutes-for-rate-clues/articleshow/137125640.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T02:12:32+00:00",
-      "summary": "Gold climbed on Tuesday as investors looked ahead to the Federal Reserve’s latest meeting minutes. Spot bullion touched $3,601.08 an ounce, and February US futures traded at $3,614.40. Despite the rise, gold remained set for quarterly and annual declines as higher interest rates weighed on demand. T",
+      "published_at": "2026-12-30T06:45:50+00:00",
+      "summary": "Micron shares fell 4.5%, extending losses to seven sessions amid concerns over Chinese competition, easing memory chip prices and potential pressure on profitability despite record quarterly revenue.",
       "sentiment": "neutral",
-      "reason": "Global gold movements have mixed impact on Indian equities."
+      "reason": "Global commodity stock movement has minimal direct Sensex impact."
     },
     {
-      "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
-      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers/articleshow/137125621.cms",
+      "title": "Critical Metals stock jumps: Why the Greenland rare-earth developer is back in focus",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/critical-metals-stock-jumps-why-the-greenland-rare-earth-developer-is-back-in-focus/slideshow/137161116.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T02:10:02+00:00",
-      "summary": "The dollar remained near a 21-month high as strikes in Cuba and ongoing conflicts bolstered demand. The yen hovered around 162.58 per dollar after touching 162.91 on Monday, with officials monitoring moves. Investors also watched a US proposal on AI chip exports to China, while markets priced an 83%",
+      "published_at": "2026-12-30T06:19:03+00:00",
+      "summary": "Critical Metals shares surged nearly 20% amid renewed US-China rare-earth supply concerns. Its Greenland mining project attracted investor interest, though funding challenges, delayed revenue and execution risks remain significant.",
+      "sentiment": "bullish",
+      "reason": "Brokerage upside targets generally encourage positive retail investor sentiment."
+    },
+    {
+      "title": "Want to ride the 2027 market rally? Axis Direct names 9 stocks with up to 54% upside",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/want-to-ride-the-2027-market-rally-axis-direct-names-9-stocks-with-up-to-54-upside/slideshow/137159876.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-30T05:10:26+00:00",
+      "summary": "Axis Direct expects Indian markets to reach new highs in 2027, with benchmark gains remaining in single digits. Its nine stock picks span banking, consumer goods, aluminium, healthcare, life sciences, auto components and cement sectors. Pricol and Star Cement show the highest stated upside, at 54% a",
+      "sentiment": "bullish",
+      "reason": "Positive market rally outlook supports domestic investor confidence."
+    },
+    {
+      "title": "Investors seek new winners on D-Street as blue-chip bets unravel",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-seek-new-winners-on-d-street-as-blue-chip-bets-unravel/articleshow/137158662.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-30T04:58:44+00:00",
+      "summary": "Indian equities enter 2027 amid shifting investment trends, with pharmaceuticals, AI-linked hardware and stock exchanges emerging as top performers in 2026. Meanwhile, IT, infrastructure and Reliance Industries struggled. Investors will watch earnings recovery, foreign inflows, government spending a",
+      "sentiment": "neutral",
+      "reason": "Shifting investor focus among large-cap stocks."
+    },
+    {
+      "title": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/heg-advanced-materials-among-5-stocks-closing-below-vwap-do-you-own-any/slideshow/137157698.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-30T03:47:31+00:00",
+      "summary": "Five Nifty500 stocks closed more than 2% below their VWAP on December 29, according to StockEdge's technical scan, a sign of selling pressure into the close.",
       "sentiment": "bearish",
-      "reason": "Global safe-haven demand strengthens dollar, pressuring emerging markets."
+      "reason": "Trading below VWAP indicates short-term weakness."
     },
     {
-      "title": "Oil edges up as Hormuz attacks stoke supply concern",
-      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern/articleshow/137125600.cms",
+      "title": "​Stocks to buy in 2027: Motilal Oswal raises earnings estimates for BSE, NSE, 2 other capital market stocks. Check target prices",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T02:07:57+00:00",
-      "summary": "Oil prices edged higher in Asian trading as attacks on shipping in the Strait of Hormuz kept fears of Gulf supply disruptions alive. Brent reached $90.56 a barrel, while WTI rose to $80.33 after Monday's drop. Traders shrugged off the earlier rally tied to US strikes on Havana. Iran rejected talks w",
+      "published_at": "2026-12-30T03:38:48+00:00",
+      "summary": "​Motilal Oswal lifted earnings estimates for four capital-market stocks as trading activity rebounded after Sebi’s closing-auction changes. The brokerage noted an 86% rise in average daily options-premium turnover, broadening potential earnings drivers. It maintained buy ratings on NSE, BSE, Groww a",
+      "sentiment": "bullish",
+      "reason": "Brokerage raises earnings estimates and target prices."
+    },
+    {
+      "title": "HUDCO among 6 stocks showing RSI Trending Up",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/hudco-among-6-stocks-showing-rsi-trending-up/slideshow/137157556.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-30T03:38:39+00:00",
+      "summary": "Six Nifty500 stocks gained over 3% and featured in the RSI Trending Up scan on December 30, according to StockEdge data. The scan identifies stocks whose Relative Strength Index (RSI) crosses above 50 from below, signalling strengthening price momentum.",
+      "sentiment": "bullish",
+      "reason": "Rising RSI indicates positive momentum."
+    },
+    {
+      "title": "ET Markets Poll: How high can Nifty go in 2027? Here's what 16 experts expect",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/et-markets-poll-how-high-can-nifty-go-in-2027-heres-what-16-experts-expect/slideshow/137157268.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-30T03:17:05+00:00",
+      "summary": "Survey expectations for 2027 are broadly positive: Nine of 16 participants predict Nifty50 returns of 10–15%, while others see gains above 15% or between 5% and 10%. Ten expect large-cap stocks to outperform, though six disagree or are unsure. Domestic equities dominate preferences with 14 votes; go",
+      "sentiment": "bullish",
+      "reason": "Long-term bullish outlook from market experts."
+    },
+    {
+      "title": "Negative Breakout: These 7 stocks closed below their 200-DMAs",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/negative-breakout-these-7-stocks-closed-below-their-200-dmas/slideshow/137157033.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-30T03:07:13+00:00",
+      "summary": "Seven Nifty200 stocks closed below their 200-day moving averages (DMA) on December 29, according to StockEdge technical scan data. Trading below the 200 DMA is generally considered a negative signal, indicating weakness in a stock's long-term trend.",
       "sentiment": "bearish",
-      "reason": "Supply concerns hike oil prices, negative for India's imports."
+      "reason": "Closing below 200-DMA signals bearish trend."
     },
     {
-      "title": "Stock Market Live Updates: Sensex drops over 550 pts, Nifty below 25,200; PSU bank stocks drop",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026/liveblog/137125332.cms",
+      "title": "Dollar perched near 22-month high ahead of Fed minutes",
+      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T01:33:06+00:00",
+      "published_at": "2026-12-30T02:09:55+00:00",
+      "summary": "The dollar hovered near a 22-month high as traders awaited Fed minutes and anticipated rate hikes. The euro fell 9.5%, while the dollar index stayed on track for a 9% annual gain. Treasury yields rose as investors priced in January increases and more tightening next year. The yen neared a five-month",
+      "sentiment": "bearish",
+      "reason": "Strong dollar typically pressures emerging markets."
+    },
+    {
+      "title": "Oil prices dip despite fresh Houthi strikes on Saudi energy facilities",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-dip-despite-fresh-houthi-strikes-on-saudi-energy-facilities/articleshow/137155836.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-30T02:08:06+00:00",
+      "summary": "Oil prices fell as traders digested an 8.5-million-barrel increase in US crude inventories reported by the American Petroleum Institute and awaited the Energy Information Administration’s data. Brent dropped 0.84% to $88.62 per barrel, while West Texas Intermediate slid 0.60% to $78.46. Meanwhile, H",
+      "sentiment": "bullish",
+      "reason": "Lower oil prices benefit India's macro economy."
+    },
+    {
+      "title": "Gold holds steady as markets await Fed minutes for rate clues",
+      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-30T02:03:06+00:00",
+      "summary": "Gold prices steadied in Asian trading after falling more than 1%, as investors awaited Federal Reserve meeting minutes. Spot bullion was nearly unchanged, while February US futures slipped and gold remained headed for another monthly decline. Prices were down over 17% this year and more than 36% bel",
+      "sentiment": "neutral",
+      "reason": "Global rate clues pending without direct local market impact."
+    },
+    {
+      "title": "Stock Market Live Updates: Sensex drops over 600 pts; Nifty below 25,050; metal, pharma stocks slip",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-indigo-rbl-bank-share-price-30-december-2026/liveblog/137155562.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-30T01:33:58+00:00",
       "summary": "",
       "sentiment": "bearish",
-      "reason": "Direct market drop with PSU bank losses indicates selling pressure."
+      "reason": "Sensex and Nifty drop significantly with sector-wide declines."
     },
     {
-      "title": "Global Market Today: Asian shares gain on hopes Cuba tensions will be brief",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-shares-gain-on-hopes-cuba-tensions-will-be-brief/articleshow/137124973.cms",
+      "title": "AI trade faces tougher test as Street seeks winners beyond tech",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ai-trade-faces-tougher-test-as-street-seeks-winners-beyond-tech/articleshow/137155400.cms",
       "source": "Economic Times - Markets",
-      "published_at": "2026-12-29T00:50:36+00:00",
-      "summary": "Asian stocks rose modestly after Cuba refrained from retaliating to a US strike, calming immediate fears. Technology shares stayed cautious as Donald Trump supported legislation limiting China’s access to advanced AI chips, potentially worsening tensions. Japan and South Korea advanced, while US fut",
-      "sentiment": "bullish",
-      "reason": "Positive Asian cues boost domestic market optimism."
-    },
-    {
-      "title": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
-      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-28T16:01:10+00:00",
-      "summary": "U.S. stocks fell Monday as proposed Chinese restrictions on advanced chip exports weighed on technology shares and cooled AI-related trading. Nvidia, Intel and Micron slid, while rare-earth companies rose amid renewed Washington-Beijing tensions. President Donald Trump said he would allow legislatio",
-      "sentiment": "bearish",
-      "reason": "Negative global leads weigh on Indian investor sentiment."
-    },
-    {
-      "title": "Contra funds: Smart contrarian bet or value trap? 6 things to know",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/contra-funds-smart-contrarian-bet-or-value-trap-6-things-to-know/slideshow/137113921.cms",
-      "source": "Economic Times - Markets",
-      "published_at": "2026-12-28T14:26:25+00:00",
-      "summary": "Contra funds invest in stocks and sectors shunned by the market, betting on a recovery. Understand their strategy, risks, differences from value funds and suitability for your portfolio.",
+      "published_at": "2026-12-30T01:21:35+00:00",
+      "summary": "As investors look toward 2027, attention is shifting from AI technology vendors to businesses using the tools to lift productivity and profits. Although technology firms fueled the boom, few companies have publicly measured the payoff. Fund managers see opportunities in services and smaller industri",
       "sentiment": "neutral",
-      "reason": "Educational mutual fund article lacks immediate directional market impact."
+      "reason": "Broader global tech sector rotation without specific Indian focus."
     },
     {
-      "title": "Policies put electronics sector in top gear in 2026, exports to cross $60 bn by FY27-end",
-      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/policies-put-electronics-sector-in-top-gear-in-2026-exports-to-cross-60-bn-by-fy27-end/articleshow/137131652.cms",
-      "source": "Economic Times - Economy",
-      "published_at": "2026-12-29T07:32:22+00:00",
-      "summary": "India's electronics exports reached 45.59 billion dollars during April-November 2026, supporting expectations of exceeding 60 billion this fiscal year. Government increased component incentives and approved semiconductor programmes, while states introduced policies and manufacturing projects began p",
-      "sentiment": "bullish",
-      "reason": "Favorable government policies support electronics sector and export growth."
-    },
-    {
-      "title": "India's sugar mills find a sweeter deal overseas as crop outlook sours",
-      "url": "https://economictimes.indiatimes.com/news/economy/agriculture/india-sugar-mills-find-a-sweeter-deal-overseas-as-crop-outlook-sours-import-global-prices/articleshow/137127549.cms",
-      "source": "Economic Times - Economy",
-      "published_at": "2026-12-29T04:45:24+00:00",
-      "summary": "Buyers in India have booked 700,000 to 800,000 tonnes of raw sugar under a quota without import duties. About 400,000 tonnes have arrived, and imports may reach 3 million tonnes during the 2026-27 season. New Delhi extended the quota through July as prices fell and Brazil’s harvest accelerated in No",
-      "sentiment": "bullish",
-      "reason": "Higher global sugar prices benefit domestic sugar mills."
-    },
-    {
-      "title": "Wedding-season demand, strong domestic indicators to support industrial activity in coming months: BoB",
-      "url": "https://economictimes.indiatimes.com/news/economy/indicators/wedding-season-demand-strong-domestic-indicators-to-support-industrial-activity-in-coming-months-bob/articleshow/137127132.cms",
-      "source": "Economic Times - Economy",
-      "published_at": "2026-12-29T04:02:30+00:00",
-      "summary": "Industrial activity is expected to gain support from wedding-season demand and improving indicators, despite continuing tariff and global uncertainties. Recent GST collections, export growth, automobile sales and purchasing managers’ indices point to steady economic activity in recent months. Novemb",
-      "sentiment": "bullish",
-      "reason": "Strong domestic demand indicators support overall industrial activity."
-    },
-    {
-      "title": "Stock Market Crash LIVE: Sensex drops 500 pts, Nifty breaks 25,200; BEL, Tata Consumer lead losses",
-      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-29-nse-bse-sensex-today-nifty50-gift-nifty-us-cuba-deal-ipo-today-126122900058_1.html",
-      "source": "Business Standard",
-      "published_at": "2026-12-29T09:32:05+00:00",
-      "summary": "Sensex Today | Stock Market LIVE Updates Tuesday: In the broader markets, the Nifty MidCap 100 fell 0.26 per cent, while the Nifty SmallCap 100 rose 0.25 per cent",
+      "title": "Global Market Today: Asian equities decline, Treasuries hold losses",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-equities-decline-treasuries-hold-losses/articleshow/137155261.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-30T00:58:59+00:00",
+      "summary": "Asian stocks fell after Wall Street’s losses, with possible US AI rules rattling technology investors. South Korea’s Kospi slipped, and Alphabet and chipmakers declined after a Google code-theft incident. Treasuries steadied following inflation concerns tied to strikes on Cuba. Markets await Federal",
       "sentiment": "bearish",
-      "reason": "Indices tumble sharply amid heavy selling pressure."
+      "reason": "Negative global cues from declining Asian equities."
     },
     {
-      "title": "NBFCs' governance in focus as RBI flags growing systemic importance",
-      "url": "https://www.business-standard.com/finance/news/rbi-flags-governance-cyber-risks-as-nbfcs-grow-in-systemic-importance-126122801256_1.html",
-      "source": "Business Standard",
-      "published_at": "2026-12-28T18:21:57+00:00",
-      "summary": "The RBI added that deeper bank-NBFC interconnectedness necessitates diversification of funding sources as a risk-mitigation strategy",
+      "title": "Market Trading Guide: Motilal Oswal among 4 stocks to buy on Wednesday for strong returns",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/market-trading-guide-motilal-oswal-among-4-stocks-to-buy-on-wednesday-for-strong-returns/slideshow/137145366.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-29T15:34:34+00:00",
+      "summary": "Motilal Oswal, Fortis Healthcare, ICICI Lombard and Allied Blenders feature among four trading picks for Wednesday. Analysts share entry levels, stop losses and targets for each stock.",
+      "sentiment": "bullish",
+      "reason": "Analyst recommendations suggest specific buying opportunities for investors."
+    },
+    {
+      "title": "8 remarkable trades in global markets in 2026",
+      "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/8-remarkable-trades-in-global-markets-in-2026/slideshow/137145147.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-29T15:05:00+00:00",
+      "summary": "Global markets witnessed extraordinary trades in 2026 as geopolitical conflicts, inflation and the AI boom reshaped investment trends. From South Korea's spectacular stock rally and oil trading windfalls to prediction-market bets, Turkey's market rout and crypto losses, these eight developments high",
+      "sentiment": "neutral",
+      "reason": "Long-term global trade themes do not impact immediate sentiment."
+    },
+    {
+      "title": "Brokerages' choice: Kotak Neo, Motilal Oswal, ICICI Direct pick 15 stocks for 2027",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/brokerages-choice-kotak-neo-motilal-oswal-icici-direct-pick-15-stocks-for-2027/slideshow/137144621.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-29T14:33:50+00:00",
+      "summary": "Five leading brokerages have picked 15 stocks for 2027, with potential upside ranging from 21% to over 127%. Here are their top bets across sectors.",
+      "sentiment": "bullish",
+      "reason": "Brokerage stock picks encourage investor participation and buying."
+    },
+    {
+      "title": "Sebi tightens advertising rules for online bond platforms, mandates warning that fixed returns are not guaranteed",
+      "url": "https://economictimes.indiatimes.com/markets/bonds/sebi-tightens-advertising-rules-for-online-bond-platforms-mandates-warning-that-fixed-returns-are-not-guaranteed/articleshow/137143899.cms",
+      "source": "Economic Times - Markets",
+      "published_at": "2026-12-29T14:31:22+00:00",
+      "summary": "From April 8, 2027, SEBI will require online bond platforms to warn investors that fixed debt returns are not guaranteed. Under the revised advertising rules, every ad must carry a risk warning, and return-related language cannot suggest assured payments. Promotions must disclose issuer, maturity, c",
+      "sentiment": "neutral",
+      "reason": "Regulatory tightening affects online bonds rather than equities directly."
+    },
+    {
+      "title": "Contingency plans prepared for 263 districts across 15 states for El Nino-related drought risk, says Agriculture Minister",
+      "url": "https://economictimes.indiatimes.com/news/economy/agriculture/contingency-plans-prepared-for-263-districts-across-15-states-for-el-nino-related-drought-risk-says-agriculture-minister/articleshow/137164667.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-30T09:01:15+00:00",
+      "summary": "Ministry prepared potential plans for 263 districts in 15 states facing El Nino-related drought risks. Chouhan said states received the plans and discussed alternative crops and suitable seeds with officials. Teams visited drought-hit Maharashtra and Karnataka, assessed conditions, and submitted rec",
       "sentiment": "bearish",
-      "reason": "RBI scrutiny on NBFC governance raises systemic risk concerns."
+      "reason": "Drought risk threatens agricultural output and rural demand."
+    },
+    {
+      "title": "FTA is not a trophy to be displayed; it's an instrument to be exploited: CRF",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/fta-is-not-a-trophy-to-be-displayed-its-an-instrument-to-be-exploited-crf/articleshow/137163885.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-30T08:31:06+00:00",
+      "summary": "India’s FTA strategy will succeed through business use of market access, not agreements signed alone. CRF says authorities should monitor utilisation and help MSMEs meet origin, certification and compliance requirements. Agreements offer access for textiles, leather, chemicals, pharmaceuticals and e",
+      "sentiment": "neutral",
+      "reason": "General trade commentary without immediate market impact."
+    },
+    {
+      "title": "Three trade deals: What they mean on India's factory floors",
+      "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/three-trade-deals-what-they-mean-on-indias-factory-floors/freeform/137162978/",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-30T08:15:03+00:00",
+      "summary": "After years of uncertainty, a flurry of trade agreements promises Indian exporters something almost as valuable as lower tariffs: the confidence to plan for tomorrow.",
+      "sentiment": "bullish",
+      "reason": "Strong medium-term growth projections boost investor confidence."
+    },
+    {
+      "title": "India's growth to remain resilient in 2027, capex and exports to drive momentum, say economists",
+      "url": "https://economictimes.indiatimes.com/news/economy/indicators/indias-growth-to-remain-resilient-in-2027-capex-and-exports-to-drive-momentum-say-economists/articleshow/137145394.cms",
+      "source": "Economic Times - Economy",
+      "published_at": "2026-12-29T15:47:13+00:00",
+      "summary": "Growth is expected to moderate to around 7 per cent in FY28, with capital expenditure and exports likely to emerge as key growth drivers as the benefits of tax reforms and other domestic tailwinds fade.",
+      "sentiment": "neutral",
+      "reason": "Regulatory compliance focus without immediate financial impact."
+    },
+    {
+      "title": "RBI puts cybersecurity, third-party risks in supervisory spotlight for FY27",
+      "url": "https://www.business-standard.com/industry/banking/rbi-supervisory-priorities-fy27-cybersecurity-fraud-risk-management-third-party-oversight-126123000541_1.html",
+      "source": "Business Standard",
+      "published_at": "2026-12-30T08:31:50+00:00",
+      "summary": "Amid rising cybersecurity incidents at financial institutions, the RBI will focus on fraud risk management, third-party oversight, data governance and business continuity preparedness in FY27",
+      "sentiment": "bearish",
+      "reason": "Direct reference to Sensex drop and sector losses."
+    },
+    {
+      "title": "Stock Market LIVE: Sensex drops 600 pts, Data Patterns, Bharat Forge lead losses in Nifty Defence",
+      "url": "https://www.business-standard.com/markets/news/stock-market-live-december-30-nse-bse-sensex-today-nifty50-gift-nifty-sagar-defence-engineering-share-price-ipo-today-126123000078_1.html",
+      "source": "Business Standard",
+      "published_at": "2026-12-30T09:32:11+00:00",
+      "summary": "Sensex Today | Stock Market LIVE Updates Wednesday: The GIFT Nifty indicated that the Nifty50 may open higher. Asian markets were trading mixed",
+      "sentiment": "neutral",
+      "reason": ""
     }
   ]
 }
